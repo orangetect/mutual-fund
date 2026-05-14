@@ -41,7 +41,10 @@
 pip install fastapi uvicorn pydantic
 python app.py
 ```
-
+OR
+```
+click start.bat
+```
 服务跑在 `http://localhost:8000`，用 `demo.html` 打开前端界面。
 
 ---
