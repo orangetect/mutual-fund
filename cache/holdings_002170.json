@@ -1,0 +1,62 @@
+{
+  "fund_code": "002170",
+  "fund_name": "东吴移动互联混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 93.74,
+  "parsed_weight": 78.96,
+  "missing_weight": 14.78,
+  "positions": [
+    {
+      "stock_code": "300502",
+      "stock_name": "新易盛",
+      "weight": 9.82
+    },
+    {
+      "stock_code": "002475",
+      "stock_name": "立讯精密",
+      "weight": 9.77
+    },
+    {
+      "stock_code": "300308",
+      "stock_name": "中际旭创",
+      "weight": 9.53
+    },
+    {
+      "stock_code": "002463",
+      "stock_name": "沪电股份",
+      "weight": 9.32
+    },
+    {
+      "stock_code": "002920",
+      "stock_name": "德赛西威",
+      "weight": 8.45
+    },
+    {
+      "stock_code": "300476",
+      "stock_name": "胜宏科技",
+      "weight": 7.16
+    },
+    {
+      "stock_code": "601138",
+      "stock_name": "工业富联",
+      "weight": 6.7
+    },
+    {
+      "stock_code": "002460",
+      "stock_name": "赣锋锂业",
+      "weight": 6.61
+    },
+    {
+      "stock_code": "002273",
+      "stock_name": "水晶光电",
+      "weight": 6.01
+    },
+    {
+      "stock_code": "002709",
+      "stock_name": "天赐材料",
+      "weight": 5.59
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:17",
+  "data_source": "eastmoney"
+}

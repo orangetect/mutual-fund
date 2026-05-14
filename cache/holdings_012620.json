@@ -1,0 +1,150 @@
+{
+  "fund_code": "012620",
+  "fund_name": "嘉实中证软件服务ETF联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.76,
+  "parsed_weight": 94.7,
+  "missing_weight": 5.06,
+  "positions": [
+    {
+      "stock_code": "002230",
+      "stock_name": "科大讯飞",
+      "weight": 13.76
+    },
+    {
+      "stock_code": "300033",
+      "stock_name": "同花顺",
+      "weight": 8.27
+    },
+    {
+      "stock_code": "688111",
+      "stock_name": "金山办公",
+      "weight": 6.98
+    },
+    {
+      "stock_code": "002261",
+      "stock_name": "拓维信息",
+      "weight": 5.55
+    },
+    {
+      "stock_code": "600570",
+      "stock_name": "恒生电子",
+      "weight": 4.98
+    },
+    {
+      "stock_code": "601360",
+      "stock_name": "三六零",
+      "weight": 4.82
+    },
+    {
+      "stock_code": "300803",
+      "stock_name": "指南针",
+      "weight": 4.47
+    },
+    {
+      "stock_code": "300339",
+      "stock_name": "润和软件",
+      "weight": 3.97
+    },
+    {
+      "stock_code": "300454",
+      "stock_name": "深信服",
+      "weight": 3.28
+    },
+    {
+      "stock_code": "688568",
+      "stock_name": "中科星图",
+      "weight": 3.18
+    },
+    {
+      "stock_code": "300383",
+      "stock_name": "光环新网",
+      "weight": 3.17
+    },
+    {
+      "stock_code": "301236",
+      "stock_name": "软通动力",
+      "weight": 2.95
+    },
+    {
+      "stock_code": "600588",
+      "stock_name": "用友网络",
+      "weight": 2.95
+    },
+    {
+      "stock_code": "002405",
+      "stock_name": "四维图新",
+      "weight": 2.83
+    },
+    {
+      "stock_code": "300496",
+      "stock_name": "中科创达",
+      "weight": 2.77
+    },
+    {
+      "stock_code": "600536",
+      "stock_name": "中国软件",
+      "weight": 2.61
+    },
+    {
+      "stock_code": "600845",
+      "stock_name": "宝信软件",
+      "weight": 2.54
+    },
+    {
+      "stock_code": "688343",
+      "stock_name": "云天励飞",
+      "weight": 2.41
+    },
+    {
+      "stock_code": "002410",
+      "stock_name": "广联达",
+      "weight": 2.36
+    },
+    {
+      "stock_code": "002065",
+      "stock_name": "东华软件",
+      "weight": 2.29
+    },
+    {
+      "stock_code": "300253",
+      "stock_name": "卫宁健康",
+      "weight": 1.91
+    },
+    {
+      "stock_code": "603613",
+      "stock_name": "国联股份",
+      "weight": 1.61
+    },
+    {
+      "stock_code": "688692",
+      "stock_name": "达梦数据",
+      "weight": 1.55
+    },
+    {
+      "stock_code": "002439",
+      "stock_name": "启明星辰",
+      "weight": 1.2
+    },
+    {
+      "stock_code": "688088",
+      "stock_name": "虹软科技",
+      "weight": 1.19
+    },
+    {
+      "stock_code": "688318",
+      "stock_name": "财富趋势",
+      "weight": 1.05
+    },
+    {
+      "stock_code": "688795",
+      "stock_name": "摩尔线程",
+      "weight": 0.05
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:20",
+  "data_source": "eastmoney",
+  "original_fund_code": "012620",
+  "etf_target": "159852",
+  "is_etf_link": true
+}

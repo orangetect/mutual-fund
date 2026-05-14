@@ -1,0 +1,135 @@
+{
+  "fund_code": "017057",
+  "fund_name": "嘉实国证绿色电力ETF发起联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.39,
+  "parsed_weight": 66.26,
+  "missing_weight": 33.13,
+  "positions": [
+    {
+      "stock_code": "601985",
+      "stock_name": "中国核电",
+      "weight": 9.49
+    },
+    {
+      "stock_code": "600900",
+      "stock_name": "长江电力",
+      "weight": 8.89
+    },
+    {
+      "stock_code": "600905",
+      "stock_name": "三峡能源",
+      "weight": 8.85
+    },
+    {
+      "stock_code": "600886",
+      "stock_name": "国投电力",
+      "weight": 5.12
+    },
+    {
+      "stock_code": "003816",
+      "stock_name": "中国广核",
+      "weight": 4.83
+    },
+    {
+      "stock_code": "600674",
+      "stock_name": "川投能源",
+      "weight": 3.71
+    },
+    {
+      "stock_code": "600025",
+      "stock_name": "华能水电",
+      "weight": 2.77
+    },
+    {
+      "stock_code": "000155",
+      "stock_name": "川能动力",
+      "weight": 2.76
+    },
+    {
+      "stock_code": "600021",
+      "stock_name": "上海电力",
+      "weight": 2.48
+    },
+    {
+      "stock_code": "600011",
+      "stock_name": "华能国际",
+      "weight": 2.47
+    },
+    {
+      "stock_code": "601016",
+      "stock_name": "节能风电",
+      "weight": 2.21
+    },
+    {
+      "stock_code": "601991",
+      "stock_name": "大唐发电",
+      "weight": 2.06
+    },
+    {
+      "stock_code": "002617",
+      "stock_name": "露笑科技",
+      "weight": 1.87
+    },
+    {
+      "stock_code": "000958",
+      "stock_name": "电投产融",
+      "weight": 1.48
+    },
+    {
+      "stock_code": "600509",
+      "stock_name": "天富能源",
+      "weight": 1.15
+    },
+    {
+      "stock_code": "600744",
+      "stock_name": "华银电力",
+      "weight": 1.07
+    },
+    {
+      "stock_code": "000537",
+      "stock_name": "绿发电力",
+      "weight": 1.0
+    },
+    {
+      "stock_code": "000966",
+      "stock_name": "长源电力",
+      "weight": 1.0
+    },
+    {
+      "stock_code": "600979",
+      "stock_name": "广安爱众",
+      "weight": 0.61
+    },
+    {
+      "stock_code": "600101",
+      "stock_name": "明星电力",
+      "weight": 0.56
+    },
+    {
+      "stock_code": "600644",
+      "stock_name": "乐山电力",
+      "weight": 0.53
+    },
+    {
+      "stock_code": "000722",
+      "stock_name": "湖南发展",
+      "weight": 0.51
+    },
+    {
+      "stock_code": "000862",
+      "stock_name": "银星能源",
+      "weight": 0.5
+    },
+    {
+      "stock_code": "600505",
+      "stock_name": "西昌电力",
+      "weight": 0.34
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:40",
+  "data_source": "eastmoney",
+  "original_fund_code": "017057",
+  "etf_target": "159625",
+  "is_etf_link": true
+}

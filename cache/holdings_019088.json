@@ -1,0 +1,90 @@
+{
+  "fund_code": "019088",
+  "fund_name": "工银中证稀有金属主题ETF发起式联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.62,
+  "parsed_weight": 57.69,
+  "missing_weight": 41.93,
+  "positions": [
+    {
+      "stock_code": "603993",
+      "stock_name": "洛阳钼业",
+      "weight": 10.54
+    },
+    {
+      "stock_code": "600111",
+      "stock_name": "北方稀土",
+      "weight": 8.5
+    },
+    {
+      "stock_code": "000792",
+      "stock_name": "盐湖股份",
+      "weight": 8.27
+    },
+    {
+      "stock_code": "603799",
+      "stock_name": "华友钴业",
+      "weight": 6.26
+    },
+    {
+      "stock_code": "002460",
+      "stock_name": "赣锋锂业",
+      "weight": 6.24
+    },
+    {
+      "stock_code": "600549",
+      "stock_name": "厦门钨业",
+      "weight": 4.34
+    },
+    {
+      "stock_code": "002466",
+      "stock_name": "天齐锂业",
+      "weight": 4.03
+    },
+    {
+      "stock_code": "002738",
+      "stock_name": "中矿资源",
+      "weight": 3.78
+    },
+    {
+      "stock_code": "000657",
+      "stock_name": "中钨高新",
+      "weight": 3.06
+    },
+    {
+      "stock_code": "000831",
+      "stock_name": "中国稀土",
+      "weight": 2.51
+    },
+    {
+      "stock_code": "688795",
+      "stock_name": "摩尔线程",
+      "weight": 0.06
+    },
+    {
+      "stock_code": "688765",
+      "stock_name": "禾元生物",
+      "weight": 0.03
+    },
+    {
+      "stock_code": "688783",
+      "stock_name": "西安奕材",
+      "weight": 0.03
+    },
+    {
+      "stock_code": "688759",
+      "stock_name": "必贝特",
+      "weight": 0.03
+    },
+    {
+      "stock_code": "688790",
+      "stock_name": "昂瑞微",
+      "weight": 0.01
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:39",
+  "data_source": "eastmoney",
+  "original_fund_code": "019088",
+  "etf_target": "159671",
+  "is_etf_link": true
+}

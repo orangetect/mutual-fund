@@ -1,0 +1,85 @@
+{
+  "fund_code": "021934",
+  "fund_name": "富国中证通信设备主题ETF发起式联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.21,
+  "parsed_weight": 61.0,
+  "missing_weight": 38.21,
+  "positions": [
+    {
+      "stock_code": "300502",
+      "stock_name": "新易盛",
+      "weight": 14.79
+    },
+    {
+      "stock_code": "300308",
+      "stock_name": "中际旭创",
+      "weight": 13.48
+    },
+    {
+      "stock_code": "300394",
+      "stock_name": "天孚通信",
+      "weight": 8.7
+    },
+    {
+      "stock_code": "000063",
+      "stock_name": "中兴通讯",
+      "weight": 6.47
+    },
+    {
+      "stock_code": "600879",
+      "stock_name": "航天电子",
+      "weight": 3.63
+    },
+    {
+      "stock_code": "000938",
+      "stock_name": "紫光股份",
+      "weight": 3.08
+    },
+    {
+      "stock_code": "600118",
+      "stock_name": "中国卫星",
+      "weight": 2.99
+    },
+    {
+      "stock_code": "002179",
+      "stock_name": "中航光电",
+      "weight": 2.65
+    },
+    {
+      "stock_code": "600498",
+      "stock_name": "烽火通信",
+      "weight": 2.55
+    },
+    {
+      "stock_code": "002281",
+      "stock_name": "光迅科技",
+      "weight": 2.52
+    },
+    {
+      "stock_code": "688795",
+      "stock_name": "摩尔线程",
+      "weight": 0.1
+    },
+    {
+      "stock_code": "688790",
+      "stock_name": "昂瑞微",
+      "weight": 0.02
+    },
+    {
+      "stock_code": "688781",
+      "stock_name": "视涯科技",
+      "weight": 0.01
+    },
+    {
+      "stock_code": "301683",
+      "stock_name": "慧谷新材",
+      "weight": 0.01
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:41",
+  "data_source": "eastmoney",
+  "original_fund_code": "021934",
+  "etf_target": "159583",
+  "is_etf_link": true
+}

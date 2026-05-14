@@ -1,0 +1,140 @@
+{
+  "fund_code": "020406",
+  "fund_name": "国泰中证油气产业ETF发起联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.78,
+  "parsed_weight": 77.97,
+  "missing_weight": 21.81,
+  "positions": [
+    {
+      "stock_code": "600938",
+      "stock_name": "中国海油",
+      "weight": 10.87
+    },
+    {
+      "stock_code": "601857",
+      "stock_name": "中国石油",
+      "weight": 9.58
+    },
+    {
+      "stock_code": "002353",
+      "stock_name": "杰瑞股份",
+      "weight": 9.06
+    },
+    {
+      "stock_code": "601872",
+      "stock_name": "招商轮船",
+      "weight": 8.01
+    },
+    {
+      "stock_code": "600028",
+      "stock_name": "中国石化",
+      "weight": 7.63
+    },
+    {
+      "stock_code": "600026",
+      "stock_name": "中远海能",
+      "weight": 5.58
+    },
+    {
+      "stock_code": "600256",
+      "stock_name": "广汇能源",
+      "weight": 4.54
+    },
+    {
+      "stock_code": "600759",
+      "stock_name": "洲际油气",
+      "weight": 3.56
+    },
+    {
+      "stock_code": "601975",
+      "stock_name": "招商南油",
+      "weight": 2.53
+    },
+    {
+      "stock_code": "600346",
+      "stock_name": "恒力石化",
+      "weight": 2.27
+    },
+    {
+      "stock_code": "600583",
+      "stock_name": "海油工程",
+      "weight": 2.18
+    },
+    {
+      "stock_code": "600871",
+      "stock_name": "石化油服",
+      "weight": 1.75
+    },
+    {
+      "stock_code": "002639",
+      "stock_name": "雪人集团",
+      "weight": 1.59
+    },
+    {
+      "stock_code": "600968",
+      "stock_name": "海油发展",
+      "weight": 1.38
+    },
+    {
+      "stock_code": "601969",
+      "stock_name": "海南矿业",
+      "weight": 1.04
+    },
+    {
+      "stock_code": "600339",
+      "stock_name": "中油工程",
+      "weight": 1.01
+    },
+    {
+      "stock_code": "600688",
+      "stock_name": "上海石化",
+      "weight": 0.96
+    },
+    {
+      "stock_code": "300228",
+      "stock_name": "富瑞特装",
+      "weight": 0.85
+    },
+    {
+      "stock_code": "000059",
+      "stock_name": "华锦股份",
+      "weight": 0.77
+    },
+    {
+      "stock_code": "002094",
+      "stock_name": "青岛金王",
+      "weight": 0.55
+    },
+    {
+      "stock_code": "002554",
+      "stock_name": "惠博普",
+      "weight": 0.51
+    },
+    {
+      "stock_code": "000852",
+      "stock_name": "石化机械",
+      "weight": 0.5
+    },
+    {
+      "stock_code": "002549",
+      "stock_name": "凯美特气",
+      "weight": 0.45
+    },
+    {
+      "stock_code": "600724",
+      "stock_name": "宁波富达",
+      "weight": 0.4
+    },
+    {
+      "stock_code": "000096",
+      "stock_name": "广聚能源",
+      "weight": 0.4
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:36",
+  "data_source": "eastmoney",
+  "original_fund_code": "020406",
+  "etf_target": "561360",
+  "is_etf_link": true
+}

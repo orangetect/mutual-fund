@@ -1,0 +1,90 @@
+{
+  "fund_code": "018173",
+  "fund_name": "华泰柏瑞中证电力全指ETF发起式联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.57,
+  "parsed_weight": 52.47,
+  "missing_weight": 47.1,
+  "positions": [
+    {
+      "stock_code": "600900",
+      "stock_name": "长江电力",
+      "weight": 9.0
+    },
+    {
+      "stock_code": "601985",
+      "stock_name": "中国核电",
+      "weight": 7.91
+    },
+    {
+      "stock_code": "600905",
+      "stock_name": "三峡能源",
+      "weight": 6.47
+    },
+    {
+      "stock_code": "600795",
+      "stock_name": "国电电力",
+      "weight": 4.57
+    },
+    {
+      "stock_code": "600157",
+      "stock_name": "永泰能源",
+      "weight": 4.17
+    },
+    {
+      "stock_code": "003816",
+      "stock_name": "中国广核",
+      "weight": 3.85
+    },
+    {
+      "stock_code": "600886",
+      "stock_name": "国投电力",
+      "weight": 3.6
+    },
+    {
+      "stock_code": "600011",
+      "stock_name": "华能国际",
+      "weight": 3.27
+    },
+    {
+      "stock_code": "600674",
+      "stock_name": "川投能源",
+      "weight": 3.09
+    },
+    {
+      "stock_code": "600021",
+      "stock_name": "上海电力",
+      "weight": 2.73
+    },
+    {
+      "stock_code": "601016",
+      "stock_name": "节能风电",
+      "weight": 1.75
+    },
+    {
+      "stock_code": "000537",
+      "stock_name": "绿发电力",
+      "weight": 0.89
+    },
+    {
+      "stock_code": "600744",
+      "stock_name": "华银电力",
+      "weight": 0.81
+    },
+    {
+      "stock_code": "600644",
+      "stock_name": "乐山电力",
+      "weight": 0.35
+    },
+    {
+      "stock_code": "001280",
+      "stock_name": "中国铀业",
+      "weight": 0.01
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:40",
+  "data_source": "eastmoney",
+  "original_fund_code": "018173",
+  "etf_target": "561560",
+  "is_etf_link": true
+}

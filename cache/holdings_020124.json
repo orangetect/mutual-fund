@@ -1,0 +1,62 @@
+{
+  "fund_code": "020124",
+  "fund_name": "银华沪深股通精选混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 88.69,
+  "parsed_weight": 51.77,
+  "missing_weight": 36.92,
+  "positions": [
+    {
+      "stock_code": "600030",
+      "stock_name": "中信证券",
+      "weight": 7.51
+    },
+    {
+      "stock_code": "601688",
+      "stock_name": "华泰证券",
+      "weight": 7.11
+    },
+    {
+      "stock_code": "000728",
+      "stock_name": "国元证券",
+      "weight": 5.6
+    },
+    {
+      "stock_code": "601211",
+      "stock_name": "国泰海通",
+      "weight": 5.48
+    },
+    {
+      "stock_code": "600958",
+      "stock_name": "东方证券",
+      "weight": 5.42
+    },
+    {
+      "stock_code": "000776",
+      "stock_name": "广发证券",
+      "weight": 5.34
+    },
+    {
+      "stock_code": "601377",
+      "stock_name": "兴业证券",
+      "weight": 5.13
+    },
+    {
+      "stock_code": "002027",
+      "stock_name": "分众传媒",
+      "weight": 4.26
+    },
+    {
+      "stock_code": "601888",
+      "stock_name": "中国中免",
+      "weight": 3.0
+    },
+    {
+      "stock_code": "600547",
+      "stock_name": "山东黄金",
+      "weight": 2.92
+    }
+  ],
+  "fetched_at": "2026-05-07 23:11:27",
+  "data_source": "eastmoney"
+}

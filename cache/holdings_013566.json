@@ -1,0 +1,62 @@
+{
+  "fund_code": "013566",
+  "fund_name": "华夏军工安全混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 94.75,
+  "parsed_weight": 77.92,
+  "missing_weight": 16.83,
+  "positions": [
+    {
+      "stock_code": "600378",
+      "stock_name": "昊华科技",
+      "weight": 8.75
+    },
+    {
+      "stock_code": "600562",
+      "stock_name": "国睿科技",
+      "weight": 8.75
+    },
+    {
+      "stock_code": "002025",
+      "stock_name": "航天电器",
+      "weight": 8.66
+    },
+    {
+      "stock_code": "688385",
+      "stock_name": "复旦微电",
+      "weight": 8.63
+    },
+    {
+      "stock_code": "688281",
+      "stock_name": "华秦科技",
+      "weight": 7.85
+    },
+    {
+      "stock_code": "600862",
+      "stock_name": "中航高科",
+      "weight": 7.55
+    },
+    {
+      "stock_code": "688375",
+      "stock_name": "国博电子",
+      "weight": 7.34
+    },
+    {
+      "stock_code": "300395",
+      "stock_name": "菲利华",
+      "weight": 6.92
+    },
+    {
+      "stock_code": "600482",
+      "stock_name": "中国动力",
+      "weight": 6.91
+    },
+    {
+      "stock_code": "300593",
+      "stock_name": "新雷能",
+      "weight": 6.56
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:35",
+  "data_source": "eastmoney"
+}

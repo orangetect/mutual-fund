@@ -1,0 +1,17 @@
+{
+  "fund_code": "021654",
+  "fund_name": "南方中证全指计算机ETF发起联接C",
+  "holdings_asof_date": "2025-03-31",
+  "stock_total_weight": 0.0,
+  "parsed_weight": 0.01,
+  "missing_weight": 0,
+  "positions": [
+    {
+      "stock_code": "300561",
+      "stock_name": "汇金科技",
+      "weight": 0.01
+    }
+  ],
+  "fetched_at": "2026-05-14 14:04:59",
+  "data_source": "eastmoney"
+}

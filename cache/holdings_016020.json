@@ -1,0 +1,90 @@
+{
+  "fund_code": "016020",
+  "fund_name": "招商中证电池主题ETF联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.75,
+  "parsed_weight": 51.5,
+  "missing_weight": 48.25,
+  "positions": [
+    {
+      "stock_code": "300750",
+      "stock_name": "宁德时代",
+      "weight": 10.22
+    },
+    {
+      "stock_code": "300274",
+      "stock_name": "阳光电源",
+      "weight": 8.3
+    },
+    {
+      "stock_code": "002050",
+      "stock_name": "三花智控",
+      "weight": 6.5
+    },
+    {
+      "stock_code": "300014",
+      "stock_name": "亿纬锂能",
+      "weight": 5.3
+    },
+    {
+      "stock_code": "002709",
+      "stock_name": "天赐材料",
+      "weight": 4.48
+    },
+    {
+      "stock_code": "300450",
+      "stock_name": "先导智能",
+      "weight": 3.59
+    },
+    {
+      "stock_code": "605117",
+      "stock_name": "德业股份",
+      "weight": 3.28
+    },
+    {
+      "stock_code": "002340",
+      "stock_name": "格林美",
+      "weight": 2.75
+    },
+    {
+      "stock_code": "002812",
+      "stock_name": "恩捷股份",
+      "weight": 2.74
+    },
+    {
+      "stock_code": "002074",
+      "stock_name": "国轩高科",
+      "weight": 2.65
+    },
+    {
+      "stock_code": "300409",
+      "stock_name": "道氏技术",
+      "weight": 1.33
+    },
+    {
+      "stock_code": "301238",
+      "stock_name": "瑞泰新材",
+      "weight": 0.31
+    },
+    {
+      "stock_code": "688795",
+      "stock_name": "摩尔线程",
+      "weight": 0.03
+    },
+    {
+      "stock_code": "688790",
+      "stock_name": "昂瑞微",
+      "weight": 0.01
+    },
+    {
+      "stock_code": "688765",
+      "stock_name": "禾元生物",
+      "weight": 0.01
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:21",
+  "data_source": "eastmoney",
+  "original_fund_code": "016020",
+  "etf_target": "561910",
+  "is_etf_link": true
+}

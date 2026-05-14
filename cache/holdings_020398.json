@@ -1,0 +1,67 @@
+{
+  "fund_code": "020398",
+  "fund_name": "中银港股通医药混合发起C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 91.87,
+  "parsed_weight": 79.89,
+  "missing_weight": 11.98,
+  "positions": [
+    {
+      "stock_code": "09926",
+      "stock_name": "康方生物",
+      "weight": 10.17
+    },
+    {
+      "stock_code": "09606",
+      "stock_name": "映恩生物-B",
+      "weight": 10.15
+    },
+    {
+      "stock_code": "06990",
+      "stock_name": "科伦博泰生物",
+      "weight": 9.97
+    },
+    {
+      "stock_code": "09995",
+      "stock_name": "荣昌生物",
+      "weight": 9.74
+    },
+    {
+      "stock_code": "01530",
+      "stock_name": "三生制药",
+      "weight": 9.74
+    },
+    {
+      "stock_code": "01801",
+      "stock_name": "信达生物",
+      "weight": 8.57
+    },
+    {
+      "stock_code": "01276",
+      "stock_name": "恒瑞医药",
+      "weight": 5.95
+    },
+    {
+      "stock_code": "01877",
+      "stock_name": "君实生物",
+      "weight": 5.45
+    },
+    {
+      "stock_code": "02162",
+      "stock_name": "康诺亚-B",
+      "weight": 4.1
+    },
+    {
+      "stock_code": "06160",
+      "stock_name": "百济神州",
+      "weight": 4.05
+    },
+    {
+      "stock_code": "600276",
+      "stock_name": "恒瑞医药",
+      "weight": 2.0
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:32",
+  "data_source": "eastmoney"
+}

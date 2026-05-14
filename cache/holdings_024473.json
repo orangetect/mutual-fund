@@ -1,0 +1,62 @@
+{
+  "fund_code": "024473",
+  "fund_name": "信澳优势行业混合A",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 92.96,
+  "parsed_weight": 85.01,
+  "missing_weight": 7.95,
+  "positions": [
+    {
+      "stock_code": "301338",
+      "stock_name": "凯格精机",
+      "weight": 9.93
+    },
+    {
+      "stock_code": "301128",
+      "stock_name": "强瑞技术",
+      "weight": 9.89
+    },
+    {
+      "stock_code": "002384",
+      "stock_name": "东山精密",
+      "weight": 9.83
+    },
+    {
+      "stock_code": "300502",
+      "stock_name": "新易盛",
+      "weight": 9.58
+    },
+    {
+      "stock_code": "300308",
+      "stock_name": "中际旭创",
+      "weight": 9.53
+    },
+    {
+      "stock_code": "002837",
+      "stock_name": "英维克",
+      "weight": 9.37
+    },
+    {
+      "stock_code": "301086",
+      "stock_name": "鸿富瀚",
+      "weight": 8.96
+    },
+    {
+      "stock_code": "688668",
+      "stock_name": "鼎通科技",
+      "weight": 8.93
+    },
+    {
+      "stock_code": "300857",
+      "stock_name": "协创数据",
+      "weight": 5.02
+    },
+    {
+      "stock_code": "688766",
+      "stock_name": "普冉股份",
+      "weight": 3.97
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:17",
+  "data_source": "eastmoney"
+}

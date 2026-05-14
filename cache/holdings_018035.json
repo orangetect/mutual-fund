@@ -1,0 +1,70 @@
+{
+  "fund_code": "018035",
+  "fund_name": "国泰国证绿色电力ETF发起联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.62,
+  "parsed_weight": 51.62,
+  "missing_weight": 48.0,
+  "positions": [
+    {
+      "stock_code": "601985",
+      "stock_name": "中国核电",
+      "weight": 9.51
+    },
+    {
+      "stock_code": "600900",
+      "stock_name": "长江电力",
+      "weight": 8.96
+    },
+    {
+      "stock_code": "600905",
+      "stock_name": "三峡能源",
+      "weight": 8.9
+    },
+    {
+      "stock_code": "600886",
+      "stock_name": "国投电力",
+      "weight": 5.17
+    },
+    {
+      "stock_code": "003816",
+      "stock_name": "中国广核",
+      "weight": 4.83
+    },
+    {
+      "stock_code": "600674",
+      "stock_name": "川投能源",
+      "weight": 3.74
+    },
+    {
+      "stock_code": "600025",
+      "stock_name": "华能水电",
+      "weight": 2.8
+    },
+    {
+      "stock_code": "000155",
+      "stock_name": "川能动力",
+      "weight": 2.75
+    },
+    {
+      "stock_code": "600011",
+      "stock_name": "华能国际",
+      "weight": 2.48
+    },
+    {
+      "stock_code": "600021",
+      "stock_name": "上海电力",
+      "weight": 2.47
+    },
+    {
+      "stock_code": "603459",
+      "stock_name": "红板科技",
+      "weight": 0.01
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:40",
+  "data_source": "eastmoney",
+  "original_fund_code": "018035",
+  "etf_target": "159669",
+  "is_etf_link": true
+}

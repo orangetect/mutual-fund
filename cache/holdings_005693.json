@@ -1,0 +1,65 @@
+{
+  "fund_code": "005693",
+  "fund_name": "广发中证军工ETF联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.78,
+  "parsed_weight": 35.31,
+  "missing_weight": 64.47,
+  "positions": [
+    {
+      "stock_code": "600150",
+      "stock_name": "中国船舶",
+      "weight": 8.47
+    },
+    {
+      "stock_code": "600893",
+      "stock_name": "航发动力",
+      "weight": 4.04
+    },
+    {
+      "stock_code": "600879",
+      "stock_name": "航天电子",
+      "weight": 3.7
+    },
+    {
+      "stock_code": "002625",
+      "stock_name": "光启技术",
+      "weight": 3.65
+    },
+    {
+      "stock_code": "600118",
+      "stock_name": "中国卫星",
+      "weight": 3.05
+    },
+    {
+      "stock_code": "002179",
+      "stock_name": "中航光电",
+      "weight": 2.71
+    },
+    {
+      "stock_code": "600760",
+      "stock_name": "中航沈飞",
+      "weight": 2.63
+    },
+    {
+      "stock_code": "300395",
+      "stock_name": "菲利华",
+      "weight": 2.41
+    },
+    {
+      "stock_code": "688002",
+      "stock_name": "睿创微纳",
+      "weight": 2.35
+    },
+    {
+      "stock_code": "000547",
+      "stock_name": "航天发展",
+      "weight": 2.3
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:35",
+  "data_source": "eastmoney",
+  "original_fund_code": "005693",
+  "etf_target": "512680",
+  "is_etf_link": true
+}

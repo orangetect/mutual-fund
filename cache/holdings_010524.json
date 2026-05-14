@@ -1,0 +1,70 @@
+{
+  "fund_code": "010524",
+  "fund_name": "银华中证5G通信主题ETF联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.23,
+  "parsed_weight": 58.34,
+  "missing_weight": 40.89,
+  "positions": [
+    {
+      "stock_code": "300502",
+      "stock_name": "新易盛",
+      "weight": 10.32
+    },
+    {
+      "stock_code": "300308",
+      "stock_name": "中际旭创",
+      "weight": 9.27
+    },
+    {
+      "stock_code": "002475",
+      "stock_name": "立讯精密",
+      "weight": 7.67
+    },
+    {
+      "stock_code": "601138",
+      "stock_name": "工业富联",
+      "weight": 6.7
+    },
+    {
+      "stock_code": "603986",
+      "stock_name": "兆易创新",
+      "weight": 5.26
+    },
+    {
+      "stock_code": "300394",
+      "stock_name": "天孚通信",
+      "weight": 4.64
+    },
+    {
+      "stock_code": "002384",
+      "stock_name": "东山精密",
+      "weight": 4.27
+    },
+    {
+      "stock_code": "600487",
+      "stock_name": "亨通光电",
+      "weight": 3.42
+    },
+    {
+      "stock_code": "000063",
+      "stock_name": "中兴通讯",
+      "weight": 3.4
+    },
+    {
+      "stock_code": "002463",
+      "stock_name": "沪电股份",
+      "weight": 3.38
+    },
+    {
+      "stock_code": "688813",
+      "stock_name": "泰金新能",
+      "weight": 0.01
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:14",
+  "data_source": "eastmoney",
+  "original_fund_code": "010524",
+  "etf_target": "159994",
+  "is_etf_link": true
+}

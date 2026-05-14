@@ -1,0 +1,62 @@
+{
+  "fund_code": "013346",
+  "fund_name": "富荣信息技术混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 84.84,
+  "parsed_weight": 58.34,
+  "missing_weight": 26.5,
+  "positions": [
+    {
+      "stock_code": "688521",
+      "stock_name": "芯原股份",
+      "weight": 7.36
+    },
+    {
+      "stock_code": "688041",
+      "stock_name": "海光信息",
+      "weight": 6.93
+    },
+    {
+      "stock_code": "688256",
+      "stock_name": "寒武纪",
+      "weight": 6.91
+    },
+    {
+      "stock_code": "300017",
+      "stock_name": "网宿科技",
+      "weight": 6.78
+    },
+    {
+      "stock_code": "688158",
+      "stock_name": "优刻得",
+      "weight": 6.52
+    },
+    {
+      "stock_code": "688702",
+      "stock_name": "盛科通信",
+      "weight": 5.07
+    },
+    {
+      "stock_code": "300857",
+      "stock_name": "协创数据",
+      "weight": 5.0
+    },
+    {
+      "stock_code": "300442",
+      "stock_name": "润泽科技",
+      "weight": 4.72
+    },
+    {
+      "stock_code": "688629",
+      "stock_name": "华丰科技",
+      "weight": 4.62
+    },
+    {
+      "stock_code": "301396",
+      "stock_name": "宏景科技",
+      "weight": 4.43
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:18",
+  "data_source": "eastmoney"
+}

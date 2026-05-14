@@ -1,0 +1,62 @@
+{
+  "fund_code": "021492",
+  "fund_name": "中航远见领航混合发起C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 93.89,
+  "parsed_weight": 88.3,
+  "missing_weight": 5.59,
+  "positions": [
+    {
+      "stock_code": "688018",
+      "stock_name": "乐鑫科技",
+      "weight": 9.98
+    },
+    {
+      "stock_code": "688608",
+      "stock_name": "恒玄科技",
+      "weight": 9.57
+    },
+    {
+      "stock_code": "688099",
+      "stock_name": "晶晨股份",
+      "weight": 9.48
+    },
+    {
+      "stock_code": "603893",
+      "stock_name": "瑞芯微",
+      "weight": 9.37
+    },
+    {
+      "stock_code": "688332",
+      "stock_name": "中科蓝讯",
+      "weight": 9.15
+    },
+    {
+      "stock_code": "688049",
+      "stock_name": "炬芯科技",
+      "weight": 9.07
+    },
+    {
+      "stock_code": "300458",
+      "stock_name": "全志科技",
+      "weight": 8.8
+    },
+    {
+      "stock_code": "688591",
+      "stock_name": "泰凌微",
+      "weight": 8.57
+    },
+    {
+      "stock_code": "688220",
+      "stock_name": "翱捷科技",
+      "weight": 8.19
+    },
+    {
+      "stock_code": "603986",
+      "stock_name": "兆易创新",
+      "weight": 6.12
+    }
+  ],
+  "fetched_at": "2026-05-07 23:12:21",
+  "data_source": "eastmoney"
+}

@@ -1,0 +1,62 @@
+{
+  "fund_code": "020107",
+  "fund_name": "兴业安保优选混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 88.93,
+  "parsed_weight": 55.23,
+  "missing_weight": 33.7,
+  "positions": [
+    {
+      "stock_code": "688002",
+      "stock_name": "睿创微纳",
+      "weight": 7.49
+    },
+    {
+      "stock_code": "600760",
+      "stock_name": "中航沈飞",
+      "weight": 7.37
+    },
+    {
+      "stock_code": "688552",
+      "stock_name": "航天南湖",
+      "weight": 6.26
+    },
+    {
+      "stock_code": "688708",
+      "stock_name": "佳驰科技",
+      "weight": 5.71
+    },
+    {
+      "stock_code": "600893",
+      "stock_name": "航发动力",
+      "weight": 4.92
+    },
+    {
+      "stock_code": "300699",
+      "stock_name": "光威复材",
+      "weight": 4.83
+    },
+    {
+      "stock_code": "600562",
+      "stock_name": "国睿科技",
+      "weight": 4.78
+    },
+    {
+      "stock_code": "300900",
+      "stock_name": "广联航空",
+      "weight": 4.73
+    },
+    {
+      "stock_code": "600316",
+      "stock_name": "洪都航空",
+      "weight": 4.58
+    },
+    {
+      "stock_code": "302132",
+      "stock_name": "中航成飞",
+      "weight": 4.56
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:35",
+  "data_source": "eastmoney"
+}

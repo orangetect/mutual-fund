@@ -1,0 +1,67 @@
+{
+  "fund_code": "017836",
+  "fund_name": "信澳匠心回报混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 90.75,
+  "parsed_weight": 67.17,
+  "missing_weight": 23.58,
+  "positions": [
+    {
+      "stock_code": "603379",
+      "stock_name": "三美股份",
+      "weight": 9.74
+    },
+    {
+      "stock_code": "605020",
+      "stock_name": "永和股份",
+      "weight": 9.63
+    },
+    {
+      "stock_code": "600378",
+      "stock_name": "昊华科技",
+      "weight": 9.62
+    },
+    {
+      "stock_code": "00189",
+      "stock_name": "东岳集团",
+      "weight": 9.32
+    },
+    {
+      "stock_code": "600160",
+      "stock_name": "巨化股份",
+      "weight": 9.01
+    },
+    {
+      "stock_code": "600585",
+      "stock_name": "海螺水泥",
+      "weight": 4.98
+    },
+    {
+      "stock_code": "002683",
+      "stock_name": "广东宏大",
+      "weight": 4.93
+    },
+    {
+      "stock_code": "603227",
+      "stock_name": "雪峰科技",
+      "weight": 3.85
+    },
+    {
+      "stock_code": "688196",
+      "stock_name": "卓越新能",
+      "weight": 2.58
+    },
+    {
+      "stock_code": "000708",
+      "stock_name": "中信特钢",
+      "weight": 2.52
+    },
+    {
+      "stock_code": "00914",
+      "stock_name": "海螺水泥",
+      "weight": 0.99
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:41",
+  "data_source": "eastmoney"
+}

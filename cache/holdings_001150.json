@@ -1,0 +1,67 @@
+{
+  "fund_code": "001150",
+  "fund_name": "融通互联网传媒灵活配置混合",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 92.89,
+  "parsed_weight": 52.29,
+  "missing_weight": 40.6,
+  "positions": [
+    {
+      "stock_code": "688258",
+      "stock_name": "卓易信息",
+      "weight": 7.7
+    },
+    {
+      "stock_code": "301162",
+      "stock_name": "国能日新",
+      "weight": 7.6
+    },
+    {
+      "stock_code": "300785",
+      "stock_name": "值得买",
+      "weight": 7.57
+    },
+    {
+      "stock_code": "603171",
+      "stock_name": "税友股份",
+      "weight": 5.37
+    },
+    {
+      "stock_code": "688615",
+      "stock_name": "合合信息",
+      "weight": 4.66
+    },
+    {
+      "stock_code": "300170",
+      "stock_name": "汉得信息",
+      "weight": 4.46
+    },
+    {
+      "stock_code": "300017",
+      "stock_name": "网宿科技",
+      "weight": 4.34
+    },
+    {
+      "stock_code": "688095",
+      "stock_name": "福昕软件",
+      "weight": 3.15
+    },
+    {
+      "stock_code": "688031",
+      "stock_name": "星环科技",
+      "weight": 3.01
+    },
+    {
+      "stock_code": "603039",
+      "stock_name": "泛微网络",
+      "weight": 2.94
+    },
+    {
+      "stock_code": "920227",
+      "stock_name": "美登科技",
+      "weight": 1.49
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:17",
+  "data_source": "eastmoney"
+}

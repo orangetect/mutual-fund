@@ -1,0 +1,67 @@
+{
+  "fund_code": "017037",
+  "fund_name": "嘉实低碳精选混合发起式C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 60.97,
+  "parsed_weight": 32.9,
+  "missing_weight": 28.07,
+  "positions": [
+    {
+      "stock_code": "300772",
+      "stock_name": "运达股份",
+      "weight": 5.06
+    },
+    {
+      "stock_code": "300274",
+      "stock_name": "阳光电源",
+      "weight": 4.88
+    },
+    {
+      "stock_code": "300750",
+      "stock_name": "宁德时代",
+      "weight": 3.37
+    },
+    {
+      "stock_code": "605117",
+      "stock_name": "德业股份",
+      "weight": 3.27
+    },
+    {
+      "stock_code": "605305",
+      "stock_name": "中际联合",
+      "weight": 3.02
+    },
+    {
+      "stock_code": "002203",
+      "stock_name": "海亮股份",
+      "weight": 2.61
+    },
+    {
+      "stock_code": "02208",
+      "stock_name": "金风科技",
+      "weight": 2.48
+    },
+    {
+      "stock_code": "688223",
+      "stock_name": "晶科能源",
+      "weight": 2.36
+    },
+    {
+      "stock_code": "002487",
+      "stock_name": "大金重工",
+      "weight": 2.35
+    },
+    {
+      "stock_code": "001283",
+      "stock_name": "豪鹏科技",
+      "weight": 2.34
+    },
+    {
+      "stock_code": "002202",
+      "stock_name": "金风科技",
+      "weight": 1.16
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:42",
+  "data_source": "eastmoney"
+}

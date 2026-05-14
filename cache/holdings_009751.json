@@ -1,0 +1,62 @@
+{
+  "fund_code": "009751",
+  "fund_name": "汇安价值蓝筹混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 92.9,
+  "parsed_weight": 52.15,
+  "missing_weight": 40.75,
+  "positions": [
+    {
+      "stock_code": "688002",
+      "stock_name": "睿创微纳",
+      "weight": 8.36
+    },
+    {
+      "stock_code": "600498",
+      "stock_name": "烽火通信",
+      "weight": 8.14
+    },
+    {
+      "stock_code": "002149",
+      "stock_name": "西部材料",
+      "weight": 6.04
+    },
+    {
+      "stock_code": "300136",
+      "stock_name": "信维通信",
+      "weight": 5.15
+    },
+    {
+      "stock_code": "603067",
+      "stock_name": "振华股份",
+      "weight": 4.85
+    },
+    {
+      "stock_code": "600879",
+      "stock_name": "航天电子",
+      "weight": 4.54
+    },
+    {
+      "stock_code": "688387",
+      "stock_name": "信科移动",
+      "weight": 4.26
+    },
+    {
+      "stock_code": "300762",
+      "stock_name": "上海瀚讯",
+      "weight": 3.97
+    },
+    {
+      "stock_code": "002565",
+      "stock_name": "顺灏股份",
+      "weight": 3.44
+    },
+    {
+      "stock_code": "002792",
+      "stock_name": "通宇通讯",
+      "weight": 3.4
+    }
+  ],
+  "fetched_at": "2026-05-07 23:13:28",
+  "data_source": "eastmoney"
+}

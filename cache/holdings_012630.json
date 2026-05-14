@@ -1,0 +1,65 @@
+{
+  "fund_code": "012630",
+  "fund_name": "广发国证半导体芯片ETF联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.61,
+  "parsed_weight": 68.68,
+  "missing_weight": 30.93,
+  "positions": [
+    {
+      "stock_code": "688041",
+      "stock_name": "海光信息",
+      "weight": 10.04
+    },
+    {
+      "stock_code": "002371",
+      "stock_name": "北方华创",
+      "weight": 9.09
+    },
+    {
+      "stock_code": "688981",
+      "stock_name": "中芯国际",
+      "weight": 8.47
+    },
+    {
+      "stock_code": "603986",
+      "stock_name": "兆易创新",
+      "weight": 7.96
+    },
+    {
+      "stock_code": "688256",
+      "stock_name": "寒武纪",
+      "weight": 7.33
+    },
+    {
+      "stock_code": "688012",
+      "stock_name": "中微公司",
+      "weight": 7.32
+    },
+    {
+      "stock_code": "688008",
+      "stock_name": "澜起科技",
+      "weight": 7.26
+    },
+    {
+      "stock_code": "603501",
+      "stock_name": "豪威集团",
+      "weight": 4.19
+    },
+    {
+      "stock_code": "688521",
+      "stock_name": "芯原股份",
+      "weight": 3.59
+    },
+    {
+      "stock_code": "688072",
+      "stock_name": "拓荆科技",
+      "weight": 3.43
+    }
+  ],
+  "fetched_at": "2026-05-07 23:11:51",
+  "data_source": "eastmoney",
+  "original_fund_code": "012630",
+  "etf_target": "159801",
+  "is_etf_link": true
+}

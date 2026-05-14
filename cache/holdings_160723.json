@@ -1,0 +1,22 @@
+{
+  "fund_code": "160723",
+  "fund_name": "嘉实原油(QDII-LOF)",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 6.41,
+  "parsed_weight": 6.42,
+  "missing_weight": 0,
+  "positions": [
+    {
+      "stock_code": "00883",
+      "stock_name": "中国海洋石油",
+      "weight": 3.43
+    },
+    {
+      "stock_code": "00857",
+      "stock_name": "中国石油股份",
+      "weight": 2.99
+    }
+  ],
+  "fetched_at": "2026-05-14 14:05:04",
+  "data_source": "eastmoney"
+}

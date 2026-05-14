@@ -1,0 +1,62 @@
+{
+  "fund_code": "011892",
+  "fund_name": "易方达先锋成长混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 94.57,
+  "parsed_weight": 73.28,
+  "missing_weight": 21.29,
+  "positions": [
+    {
+      "stock_code": "300548",
+      "stock_name": "长芯博创",
+      "weight": 9.87
+    },
+    {
+      "stock_code": "06869",
+      "stock_name": "长飞光纤光缆",
+      "weight": 9.81
+    },
+    {
+      "stock_code": "300308",
+      "stock_name": "中际旭创",
+      "weight": 9.6
+    },
+    {
+      "stock_code": "300502",
+      "stock_name": "新易盛",
+      "weight": 9.59
+    },
+    {
+      "stock_code": "688498",
+      "stock_name": "源杰科技",
+      "weight": 9.08
+    },
+    {
+      "stock_code": "002837",
+      "stock_name": "英维克",
+      "weight": 6.37
+    },
+    {
+      "stock_code": "600487",
+      "stock_name": "亨通光电",
+      "weight": 5.86
+    },
+    {
+      "stock_code": "002384",
+      "stock_name": "东山精密",
+      "weight": 5.25
+    },
+    {
+      "stock_code": "688008",
+      "stock_name": "澜起科技",
+      "weight": 3.96
+    },
+    {
+      "stock_code": "300394",
+      "stock_name": "天孚通信",
+      "weight": 3.89
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:15",
+  "data_source": "eastmoney"
+}

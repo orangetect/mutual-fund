@@ -1,0 +1,67 @@
+{
+  "fund_code": "022150",
+  "fund_name": "诺安精选价值混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 93.36,
+  "parsed_weight": 63.36,
+  "missing_weight": 30.0,
+  "positions": [
+    {
+      "stock_code": "09926",
+      "stock_name": "康方生物",
+      "weight": 8.69
+    },
+    {
+      "stock_code": "01801",
+      "stock_name": "信达生物",
+      "weight": 8.57
+    },
+    {
+      "stock_code": "06990",
+      "stock_name": "科伦博泰生物",
+      "weight": 8.36
+    },
+    {
+      "stock_code": "600276",
+      "stock_name": "恒瑞医药",
+      "weight": 5.89
+    },
+    {
+      "stock_code": "688235",
+      "stock_name": "百济神州",
+      "weight": 5.85
+    },
+    {
+      "stock_code": "688428",
+      "stock_name": "诺诚健华",
+      "weight": 5.65
+    },
+    {
+      "stock_code": "01093",
+      "stock_name": "石药集团",
+      "weight": 5.11
+    },
+    {
+      "stock_code": "688799",
+      "stock_name": "华纳药厂",
+      "weight": 4.51
+    },
+    {
+      "stock_code": "002294",
+      "stock_name": "信立泰",
+      "weight": 4.38
+    },
+    {
+      "stock_code": "01177",
+      "stock_name": "中国生物制药",
+      "weight": 4.31
+    },
+    {
+      "stock_code": "01276",
+      "stock_name": "恒瑞医药",
+      "weight": 2.04
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:30",
+  "data_source": "eastmoney"
+}

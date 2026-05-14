@@ -1,0 +1,62 @@
+{
+  "fund_code": "015839",
+  "fund_name": "广发招利混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 93.87,
+  "parsed_weight": 66.73,
+  "missing_weight": 27.14,
+  "positions": [
+    {
+      "stock_code": "002149",
+      "stock_name": "西部材料",
+      "weight": 8.8
+    },
+    {
+      "stock_code": "300136",
+      "stock_name": "信维通信",
+      "weight": 7.04
+    },
+    {
+      "stock_code": "688387",
+      "stock_name": "信科移动",
+      "weight": 7.02
+    },
+    {
+      "stock_code": "688375",
+      "stock_name": "国博电子",
+      "weight": 6.96
+    },
+    {
+      "stock_code": "688270",
+      "stock_name": "ST臻镭",
+      "weight": 6.78
+    },
+    {
+      "stock_code": "301232",
+      "stock_name": "飞沃科技",
+      "weight": 6.78
+    },
+    {
+      "stock_code": "603958",
+      "stock_name": "哈森股份",
+      "weight": 6.17
+    },
+    {
+      "stock_code": "002465",
+      "stock_name": "海格通信",
+      "weight": 5.92
+    },
+    {
+      "stock_code": "300385",
+      "stock_name": "ST雪浪",
+      "weight": 5.72
+    },
+    {
+      "stock_code": "600343",
+      "stock_name": "航天动力",
+      "weight": 5.54
+    }
+  ],
+  "fetched_at": "2026-05-07 23:13:37",
+  "data_source": "eastmoney"
+}

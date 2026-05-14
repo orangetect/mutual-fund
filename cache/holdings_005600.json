@@ -1,0 +1,62 @@
+{
+  "fund_code": "005600",
+  "fund_name": "汇安量化优选灵活配置C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 93.28,
+  "parsed_weight": 76.98,
+  "missing_weight": 16.3,
+  "positions": [
+    {
+      "stock_code": "301150",
+      "stock_name": "中一科技",
+      "weight": 9.24
+    },
+    {
+      "stock_code": "301662",
+      "stock_name": "宏工科技",
+      "weight": 8.11
+    },
+    {
+      "stock_code": "688157",
+      "stock_name": "松井股份",
+      "weight": 7.98
+    },
+    {
+      "stock_code": "300450",
+      "stock_name": "先导智能",
+      "weight": 7.97
+    },
+    {
+      "stock_code": "688778",
+      "stock_name": "厦钨新能",
+      "weight": 7.74
+    },
+    {
+      "stock_code": "920522",
+      "stock_name": "纳科诺尔",
+      "weight": 7.63
+    },
+    {
+      "stock_code": "688359",
+      "stock_name": "三孚新科",
+      "weight": 7.5
+    },
+    {
+      "stock_code": "300490",
+      "stock_name": "华自科技",
+      "weight": 7.24
+    },
+    {
+      "stock_code": "688560",
+      "stock_name": "明冠新材",
+      "weight": 6.92
+    },
+    {
+      "stock_code": "920284",
+      "stock_name": "灵鸽科技",
+      "weight": 6.65
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:20",
+  "data_source": "eastmoney"
+}

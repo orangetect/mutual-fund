@@ -1,0 +1,115 @@
+{
+  "fund_code": "012738",
+  "fund_name": "广发创新药ETF联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.77,
+  "parsed_weight": 60.36,
+  "missing_weight": 39.41,
+  "positions": [
+    {
+      "stock_code": "603259",
+      "stock_name": "药明康德",
+      "weight": 11.52
+    },
+    {
+      "stock_code": "600276",
+      "stock_name": "恒瑞医药",
+      "weight": 9.51
+    },
+    {
+      "stock_code": "002422",
+      "stock_name": "科伦药业",
+      "weight": 3.91
+    },
+    {
+      "stock_code": "002294",
+      "stock_name": "信立泰",
+      "weight": 3.44
+    },
+    {
+      "stock_code": "600196",
+      "stock_name": "复星医药",
+      "weight": 3.41
+    },
+    {
+      "stock_code": "000963",
+      "stock_name": "华东医药",
+      "weight": 3.12
+    },
+    {
+      "stock_code": "300759",
+      "stock_name": "康龙化成",
+      "weight": 2.91
+    },
+    {
+      "stock_code": "000661",
+      "stock_name": "长春高新",
+      "weight": 2.82
+    },
+    {
+      "stock_code": "300347",
+      "stock_name": "泰格医药",
+      "weight": 2.8
+    },
+    {
+      "stock_code": "688235",
+      "stock_name": "百济神州",
+      "weight": 2.71
+    },
+    {
+      "stock_code": "603087",
+      "stock_name": "甘李药业",
+      "weight": 2.31
+    },
+    {
+      "stock_code": "000766",
+      "stock_name": "通化金马",
+      "weight": 1.89
+    },
+    {
+      "stock_code": "600521",
+      "stock_name": "华海药业",
+      "weight": 1.7
+    },
+    {
+      "stock_code": "002603",
+      "stock_name": "以岭药业",
+      "weight": 1.42
+    },
+    {
+      "stock_code": "000513",
+      "stock_name": "丽珠集团",
+      "weight": 1.24
+    },
+    {
+      "stock_code": "600380",
+      "stock_name": "健康元",
+      "weight": 1.24
+    },
+    {
+      "stock_code": "600867",
+      "stock_name": "通化东宝",
+      "weight": 1.12
+    },
+    {
+      "stock_code": "300009",
+      "stock_name": "安科生物",
+      "weight": 1.12
+    },
+    {
+      "stock_code": "600216",
+      "stock_name": "浙江医药",
+      "weight": 1.09
+    },
+    {
+      "stock_code": "600535",
+      "stock_name": "天士力",
+      "weight": 1.08
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:33",
+  "data_source": "eastmoney",
+  "original_fund_code": "012738",
+  "etf_target": "515120",
+  "is_etf_link": true
+}

@@ -1,0 +1,62 @@
+{
+  "fund_code": "017103",
+  "fund_name": "大摩数字经济混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 93.15,
+  "parsed_weight": 56.83,
+  "missing_weight": 36.32,
+  "positions": [
+    {
+      "stock_code": "300502",
+      "stock_name": "新易盛",
+      "weight": 9.43
+    },
+    {
+      "stock_code": "300308",
+      "stock_name": "中际旭创",
+      "weight": 8.76
+    },
+    {
+      "stock_code": "002384",
+      "stock_name": "东山精密",
+      "weight": 6.99
+    },
+    {
+      "stock_code": "002916",
+      "stock_name": "深南电路",
+      "weight": 6.37
+    },
+    {
+      "stock_code": "300394",
+      "stock_name": "天孚通信",
+      "weight": 5.51
+    },
+    {
+      "stock_code": "601231",
+      "stock_name": "环旭电子",
+      "weight": 4.63
+    },
+    {
+      "stock_code": "600183",
+      "stock_name": "生益科技",
+      "weight": 4.35
+    },
+    {
+      "stock_code": "688777",
+      "stock_name": "中控技术",
+      "weight": 3.83
+    },
+    {
+      "stock_code": "688498",
+      "stock_name": "源杰科技",
+      "weight": 3.51
+    },
+    {
+      "stock_code": "002837",
+      "stock_name": "英维克",
+      "weight": 3.45
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:16",
+  "data_source": "eastmoney"
+}

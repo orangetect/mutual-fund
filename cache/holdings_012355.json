@@ -1,0 +1,62 @@
+{
+  "fund_code": "012355",
+  "fund_name": "南方新能源产业趋势混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 91.6,
+  "parsed_weight": 47.97,
+  "missing_weight": 43.63,
+  "positions": [
+    {
+      "stock_code": "300750",
+      "stock_name": "宁德时代",
+      "weight": 9.24
+    },
+    {
+      "stock_code": "300274",
+      "stock_name": "阳光电源",
+      "weight": 6.29
+    },
+    {
+      "stock_code": "605117",
+      "stock_name": "德业股份",
+      "weight": 5.65
+    },
+    {
+      "stock_code": "920522",
+      "stock_name": "纳科诺尔",
+      "weight": 5.17
+    },
+    {
+      "stock_code": "603606",
+      "stock_name": "东方电缆",
+      "weight": 4.97
+    },
+    {
+      "stock_code": "688472",
+      "stock_name": "阿特斯",
+      "weight": 4.7
+    },
+    {
+      "stock_code": "601100",
+      "stock_name": "恒立液压",
+      "weight": 3.48
+    },
+    {
+      "stock_code": "601012",
+      "stock_name": "隆基绿能",
+      "weight": 2.99
+    },
+    {
+      "stock_code": "00425",
+      "stock_name": "敏实集团",
+      "weight": 2.78
+    },
+    {
+      "stock_code": "688599",
+      "stock_name": "天合光能",
+      "weight": 2.7
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:42",
+  "data_source": "eastmoney"
+}

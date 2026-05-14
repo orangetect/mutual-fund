@@ -1,0 +1,62 @@
+{
+  "fund_code": "001665",
+  "fund_name": "平安鑫安混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 88.76,
+  "parsed_weight": 73.31,
+  "missing_weight": 15.45,
+  "positions": [
+    {
+      "stock_code": "603308",
+      "stock_name": "应流股份",
+      "weight": 9.87
+    },
+    {
+      "stock_code": "600482",
+      "stock_name": "中国动力",
+      "weight": 9.83
+    },
+    {
+      "stock_code": "600875",
+      "stock_name": "东方电气",
+      "weight": 9.65
+    },
+    {
+      "stock_code": "002353",
+      "stock_name": "杰瑞股份",
+      "weight": 9.14
+    },
+    {
+      "stock_code": "000534",
+      "stock_name": "万泽股份",
+      "weight": 8.26
+    },
+    {
+      "stock_code": "002028",
+      "stock_name": "思源电气",
+      "weight": 6.42
+    },
+    {
+      "stock_code": "605060",
+      "stock_name": "联德股份",
+      "weight": 5.29
+    },
+    {
+      "stock_code": "300277",
+      "stock_name": "汽轮科技",
+      "weight": 5.08
+    },
+    {
+      "stock_code": "300274",
+      "stock_name": "阳光电源",
+      "weight": 5.05
+    },
+    {
+      "stock_code": "603067",
+      "stock_name": "振华股份",
+      "weight": 4.72
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:29",
+  "data_source": "eastmoney"
+}

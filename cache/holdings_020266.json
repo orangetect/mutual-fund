@@ -1,0 +1,62 @@
+{
+  "fund_code": "020266",
+  "fund_name": "长城产业优选混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 93.61,
+  "parsed_weight": 71.17,
+  "missing_weight": 22.44,
+  "positions": [
+    {
+      "stock_code": "09988",
+      "stock_name": "阿里巴巴-W",
+      "weight": 8.48
+    },
+    {
+      "stock_code": "00700",
+      "stock_name": "腾讯控股",
+      "weight": 8.2
+    },
+    {
+      "stock_code": "300454",
+      "stock_name": "深信服",
+      "weight": 8.14
+    },
+    {
+      "stock_code": "00268",
+      "stock_name": "金蝶国际",
+      "weight": 7.65
+    },
+    {
+      "stock_code": "603171",
+      "stock_name": "税友股份",
+      "weight": 7.42
+    },
+    {
+      "stock_code": "688088",
+      "stock_name": "虹软科技",
+      "weight": 7.17
+    },
+    {
+      "stock_code": "688111",
+      "stock_name": "金山办公",
+      "weight": 6.7
+    },
+    {
+      "stock_code": "688031",
+      "stock_name": "星环科技",
+      "weight": 6.14
+    },
+    {
+      "stock_code": "688692",
+      "stock_name": "达梦数据",
+      "weight": 6.0
+    },
+    {
+      "stock_code": "03738",
+      "stock_name": "阜博集团",
+      "weight": 5.27
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:20",
+  "data_source": "eastmoney"
+}

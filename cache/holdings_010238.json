@@ -1,0 +1,62 @@
+{
+  "fund_code": "010238",
+  "fund_name": "安信创新先锋混合发起C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 94.7,
+  "parsed_weight": 64.79,
+  "missing_weight": 29.91,
+  "positions": [
+    {
+      "stock_code": "300502",
+      "stock_name": "新易盛",
+      "weight": 9.88
+    },
+    {
+      "stock_code": "300308",
+      "stock_name": "中际旭创",
+      "weight": 9.79
+    },
+    {
+      "stock_code": "002384",
+      "stock_name": "东山精密",
+      "weight": 9.72
+    },
+    {
+      "stock_code": "300476",
+      "stock_name": "胜宏科技",
+      "weight": 8.17
+    },
+    {
+      "stock_code": "002463",
+      "stock_name": "沪电股份",
+      "weight": 5.65
+    },
+    {
+      "stock_code": "688498",
+      "stock_name": "源杰科技",
+      "weight": 5.58
+    },
+    {
+      "stock_code": "300757",
+      "stock_name": "罗博特科",
+      "weight": 5.5
+    },
+    {
+      "stock_code": "300394",
+      "stock_name": "天孚通信",
+      "weight": 4.29
+    },
+    {
+      "stock_code": "600105",
+      "stock_name": "永鼎股份",
+      "weight": 3.28
+    },
+    {
+      "stock_code": "301626",
+      "stock_name": "苏州天脉",
+      "weight": 2.93
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:16",
+  "data_source": "eastmoney"
+}

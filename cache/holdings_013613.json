@@ -1,0 +1,62 @@
+{
+  "fund_code": "013613",
+  "fund_name": "宝盈国家安全沪港深股票C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 90.41,
+  "parsed_weight": 53.61,
+  "missing_weight": 36.8,
+  "positions": [
+    {
+      "stock_code": "300502",
+      "stock_name": "新易盛",
+      "weight": 8.39
+    },
+    {
+      "stock_code": "300394",
+      "stock_name": "天孚通信",
+      "weight": 7.72
+    },
+    {
+      "stock_code": "300903",
+      "stock_name": "科翔股份",
+      "weight": 5.72
+    },
+    {
+      "stock_code": "601869",
+      "stock_name": "长飞光纤",
+      "weight": 5.63
+    },
+    {
+      "stock_code": "300308",
+      "stock_name": "中际旭创",
+      "weight": 5.02
+    },
+    {
+      "stock_code": "688627",
+      "stock_name": "精智达",
+      "weight": 4.47
+    },
+    {
+      "stock_code": "01347",
+      "stock_name": "华虹半导体",
+      "weight": 4.31
+    },
+    {
+      "stock_code": "002384",
+      "stock_name": "东山精密",
+      "weight": 4.3
+    },
+    {
+      "stock_code": "301018",
+      "stock_name": "申菱环境",
+      "weight": 4.21
+    },
+    {
+      "stock_code": "688270",
+      "stock_name": "ST臻镭",
+      "weight": 3.84
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:35",
+  "data_source": "eastmoney"
+}

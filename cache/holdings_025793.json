@@ -1,0 +1,67 @@
+{
+  "fund_code": "025793",
+  "fund_name": "东方阿尔法科技甄选混合发起C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 86.35,
+  "parsed_weight": 63.27,
+  "missing_weight": 23.08,
+  "positions": [
+    {
+      "stock_code": "603067",
+      "stock_name": "振华股份",
+      "weight": 8.55
+    },
+    {
+      "stock_code": "603308",
+      "stock_name": "应流股份",
+      "weight": 8.48
+    },
+    {
+      "stock_code": "300274",
+      "stock_name": "阳光电源",
+      "weight": 7.93
+    },
+    {
+      "stock_code": "01072",
+      "stock_name": "东方电气",
+      "weight": 6.32
+    },
+    {
+      "stock_code": "002028",
+      "stock_name": "思源电气",
+      "weight": 5.54
+    },
+    {
+      "stock_code": "002353",
+      "stock_name": "杰瑞股份",
+      "weight": 5.33
+    },
+    {
+      "stock_code": "000338",
+      "stock_name": "潍柴动力",
+      "weight": 5.21
+    },
+    {
+      "stock_code": "000962",
+      "stock_name": "东方钽业",
+      "weight": 4.57
+    },
+    {
+      "stock_code": "02577",
+      "stock_name": "英诺赛科",
+      "weight": 4.31
+    },
+    {
+      "stock_code": "002851",
+      "stock_name": "麦格米特",
+      "weight": 3.6
+    },
+    {
+      "stock_code": "600875",
+      "stock_name": "东方电气",
+      "weight": 3.43
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:30",
+  "data_source": "eastmoney"
+}

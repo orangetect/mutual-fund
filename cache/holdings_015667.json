@@ -1,0 +1,62 @@
+{
+  "fund_code": "015667",
+  "fund_name": "银河文体娱乐混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 90.08,
+  "parsed_weight": 72.74,
+  "missing_weight": 17.34,
+  "positions": [
+    {
+      "stock_code": "300364",
+      "stock_name": "中文在线",
+      "weight": 10.5
+    },
+    {
+      "stock_code": "301171",
+      "stock_name": "易点天下",
+      "weight": 10.31
+    },
+    {
+      "stock_code": "000892",
+      "stock_name": "欢瑞世纪",
+      "weight": 9.81
+    },
+    {
+      "stock_code": "301110",
+      "stock_name": "青木科技",
+      "weight": 8.34
+    },
+    {
+      "stock_code": "301231",
+      "stock_name": "荣信文化",
+      "weight": 6.84
+    },
+    {
+      "stock_code": "300785",
+      "stock_name": "值得买",
+      "weight": 6.72
+    },
+    {
+      "stock_code": "002027",
+      "stock_name": "分众传媒",
+      "weight": 5.45
+    },
+    {
+      "stock_code": "002624",
+      "stock_name": "完美世界",
+      "weight": 5.18
+    },
+    {
+      "stock_code": "002602",
+      "stock_name": "世纪华通",
+      "weight": 5.1
+    },
+    {
+      "stock_code": "300058",
+      "stock_name": "蓝色光标",
+      "weight": 4.49
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:17",
+  "data_source": "eastmoney"
+}

@@ -1,0 +1,62 @@
+{
+  "fund_code": "015395",
+  "fund_name": "招商体育文化休闲股票C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 92.75,
+  "parsed_weight": 40.91,
+  "missing_weight": 51.84,
+  "positions": [
+    {
+      "stock_code": "300785",
+      "stock_name": "值得买",
+      "weight": 4.92
+    },
+    {
+      "stock_code": "300058",
+      "stock_name": "蓝色光标",
+      "weight": 4.71
+    },
+    {
+      "stock_code": "301171",
+      "stock_name": "易点天下",
+      "weight": 4.65
+    },
+    {
+      "stock_code": "688365",
+      "stock_name": "光云科技",
+      "weight": 4.42
+    },
+    {
+      "stock_code": "300364",
+      "stock_name": "中文在线",
+      "weight": 4.3
+    },
+    {
+      "stock_code": "002517",
+      "stock_name": "恺英网络",
+      "weight": 3.87
+    },
+    {
+      "stock_code": "000681",
+      "stock_name": "视觉中国",
+      "weight": 3.84
+    },
+    {
+      "stock_code": "603598",
+      "stock_name": "引力传媒",
+      "weight": 3.78
+    },
+    {
+      "stock_code": "002558",
+      "stock_name": "巨人网络",
+      "weight": 3.39
+    },
+    {
+      "stock_code": "300418",
+      "stock_name": "昆仑万维",
+      "weight": 3.03
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:33",
+  "data_source": "eastmoney"
+}

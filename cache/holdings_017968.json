@@ -1,0 +1,62 @@
+{
+  "fund_code": "017968",
+  "fund_name": "华富科技动能混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 89.03,
+  "parsed_weight": 63.14,
+  "missing_weight": 25.89,
+  "positions": [
+    {
+      "stock_code": "301550",
+      "stock_name": "斯菱智驱",
+      "weight": 8.91
+    },
+    {
+      "stock_code": "603009",
+      "stock_name": "北特科技",
+      "weight": 8.81
+    },
+    {
+      "stock_code": "603179",
+      "stock_name": "新泉股份",
+      "weight": 7.53
+    },
+    {
+      "stock_code": "603626",
+      "stock_name": "科森科技",
+      "weight": 6.56
+    },
+    {
+      "stock_code": "688210",
+      "stock_name": "统联精密",
+      "weight": 6.39
+    },
+    {
+      "stock_code": "301529",
+      "stock_name": "福赛科技",
+      "weight": 5.54
+    },
+    {
+      "stock_code": "688109",
+      "stock_name": "品茗科技",
+      "weight": 5.29
+    },
+    {
+      "stock_code": "301225",
+      "stock_name": "恒勃股份",
+      "weight": 5.18
+    },
+    {
+      "stock_code": "003021",
+      "stock_name": "兆威机电",
+      "weight": 4.5
+    },
+    {
+      "stock_code": "603286",
+      "stock_name": "日盈电子",
+      "weight": 4.43
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:22",
+  "data_source": "eastmoney"
+}

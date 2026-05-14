@@ -1,0 +1,85 @@
+{
+  "fund_code": "012538",
+  "fund_name": "华宝中证细分化工产业主题ETF联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.53,
+  "parsed_weight": 48.56,
+  "missing_weight": 50.97,
+  "positions": [
+    {
+      "stock_code": "600309",
+      "stock_name": "万华化学",
+      "weight": 9.96
+    },
+    {
+      "stock_code": "000792",
+      "stock_name": "盐湖股份",
+      "weight": 7.89
+    },
+    {
+      "stock_code": "002709",
+      "stock_name": "天赐材料",
+      "weight": 4.41
+    },
+    {
+      "stock_code": "600989",
+      "stock_name": "宝丰能源",
+      "weight": 4.28
+    },
+    {
+      "stock_code": "000408",
+      "stock_name": "藏格矿业",
+      "weight": 4.24
+    },
+    {
+      "stock_code": "600426",
+      "stock_name": "华鲁恒升",
+      "weight": 3.57
+    },
+    {
+      "stock_code": "002648",
+      "stock_name": "卫星化学",
+      "weight": 3.21
+    },
+    {
+      "stock_code": "600160",
+      "stock_name": "巨化股份",
+      "weight": 3.11
+    },
+    {
+      "stock_code": "600346",
+      "stock_name": "恒力石化",
+      "weight": 3.07
+    },
+    {
+      "stock_code": "600096",
+      "stock_name": "云天化",
+      "weight": 2.87
+    },
+    {
+      "stock_code": "603077",
+      "stock_name": "和邦生物",
+      "weight": 1.16
+    },
+    {
+      "stock_code": "000818",
+      "stock_name": "航锦科技",
+      "weight": 0.75
+    },
+    {
+      "stock_code": "688802",
+      "stock_name": "沐曦股份",
+      "weight": 0.03
+    },
+    {
+      "stock_code": "688759",
+      "stock_name": "必贝特",
+      "weight": 0.01
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:41",
+  "data_source": "eastmoney",
+  "original_fund_code": "012538",
+  "etf_target": "516020",
+  "is_etf_link": true
+}

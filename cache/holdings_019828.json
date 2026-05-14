@@ -1,0 +1,85 @@
+{
+  "fund_code": "019828",
+  "fund_name": "鹏华国证石油天然气ETF联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.69,
+  "parsed_weight": 72.74,
+  "missing_weight": 26.95,
+  "positions": [
+    {
+      "stock_code": "601857",
+      "stock_name": "中国石油",
+      "weight": 14.87
+    },
+    {
+      "stock_code": "600938",
+      "stock_name": "中国海油",
+      "weight": 14.32
+    },
+    {
+      "stock_code": "600028",
+      "stock_name": "中国石化",
+      "weight": 10.52
+    },
+    {
+      "stock_code": "002353",
+      "stock_name": "杰瑞股份",
+      "weight": 8.58
+    },
+    {
+      "stock_code": "601872",
+      "stock_name": "招商轮船",
+      "weight": 4.71
+    },
+    {
+      "stock_code": "600026",
+      "stock_name": "中远海能",
+      "weight": 4.26
+    },
+    {
+      "stock_code": "600256",
+      "stock_name": "广汇能源",
+      "weight": 4.22
+    },
+    {
+      "stock_code": "600759",
+      "stock_name": "洲际油气",
+      "weight": 3.18
+    },
+    {
+      "stock_code": "600803",
+      "stock_name": "新奥股份",
+      "weight": 2.47
+    },
+    {
+      "stock_code": "601975",
+      "stock_name": "招商南油",
+      "weight": 2.14
+    },
+    {
+      "stock_code": "600635",
+      "stock_name": "大众公用",
+      "weight": 1.51
+    },
+    {
+      "stock_code": "603169",
+      "stock_name": "兰石重装",
+      "weight": 0.95
+    },
+    {
+      "stock_code": "300084",
+      "stock_name": "海默科技",
+      "weight": 0.53
+    },
+    {
+      "stock_code": "000407",
+      "stock_name": "胜利股份",
+      "weight": 0.48
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:36",
+  "data_source": "eastmoney",
+  "original_fund_code": "019828",
+  "etf_target": "159697",
+  "is_etf_link": true
+}

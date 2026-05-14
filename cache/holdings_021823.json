@@ -1,0 +1,65 @@
+{
+  "fund_code": "021823",
+  "fund_name": "景顺长城国证石油天然气ETF发起式联接基金C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.1,
+  "parsed_weight": 68.85,
+  "missing_weight": 30.25,
+  "positions": [
+    {
+      "stock_code": "601857",
+      "stock_name": "中国石油",
+      "weight": 14.78
+    },
+    {
+      "stock_code": "600938",
+      "stock_name": "中国海油",
+      "weight": 14.23
+    },
+    {
+      "stock_code": "600028",
+      "stock_name": "中国石化",
+      "weight": 10.46
+    },
+    {
+      "stock_code": "002353",
+      "stock_name": "杰瑞股份",
+      "weight": 8.53
+    },
+    {
+      "stock_code": "601872",
+      "stock_name": "招商轮船",
+      "weight": 4.68
+    },
+    {
+      "stock_code": "600026",
+      "stock_name": "中远海能",
+      "weight": 4.23
+    },
+    {
+      "stock_code": "600256",
+      "stock_name": "广汇能源",
+      "weight": 4.19
+    },
+    {
+      "stock_code": "600759",
+      "stock_name": "洲际油气",
+      "weight": 3.16
+    },
+    {
+      "stock_code": "600803",
+      "stock_name": "新奥股份",
+      "weight": 2.46
+    },
+    {
+      "stock_code": "601975",
+      "stock_name": "招商南油",
+      "weight": 2.13
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:36",
+  "data_source": "eastmoney",
+  "original_fund_code": "021823",
+  "etf_target": "159588",
+  "is_etf_link": true
+}

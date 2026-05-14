@@ -1,0 +1,65 @@
+{
+  "fund_code": "023598",
+  "fund_name": "景顺长城中证港股通创新药ETF联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.15,
+  "parsed_weight": 70.97,
+  "missing_weight": 28.18,
+  "positions": [
+    {
+      "stock_code": "02269",
+      "stock_name": "药明生物",
+      "weight": 10.37
+    },
+    {
+      "stock_code": "01801",
+      "stock_name": "信达生物",
+      "weight": 10.26
+    },
+    {
+      "stock_code": "06160",
+      "stock_name": "百济神州",
+      "weight": 9.16
+    },
+    {
+      "stock_code": "09926",
+      "stock_name": "康方生物",
+      "weight": 9.04
+    },
+    {
+      "stock_code": "01093",
+      "stock_name": "石药集团",
+      "weight": 6.91
+    },
+    {
+      "stock_code": "01177",
+      "stock_name": "中国生物制药",
+      "weight": 6.26
+    },
+    {
+      "stock_code": "03692",
+      "stock_name": "翰森制药",
+      "weight": 6.07
+    },
+    {
+      "stock_code": "02359",
+      "stock_name": "药明康德",
+      "weight": 5.65
+    },
+    {
+      "stock_code": "01530",
+      "stock_name": "三生制药",
+      "weight": 4.33
+    },
+    {
+      "stock_code": "02228",
+      "stock_name": "晶泰控股",
+      "weight": 2.92
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:31",
+  "data_source": "eastmoney",
+  "original_fund_code": "023598",
+  "etf_target": "513780",
+  "is_etf_link": true
+}

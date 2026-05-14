@@ -1,0 +1,97 @@
+{
+  "fund_code": "002910",
+  "fund_name": "易方达供给改革混合",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 92.62,
+  "parsed_weight": 76.5,
+  "missing_weight": 16.12,
+  "positions": [
+    {
+      "stock_code": "688200",
+      "stock_name": "华峰测控",
+      "weight": 7.74
+    },
+    {
+      "stock_code": "688521",
+      "stock_name": "芯原股份",
+      "weight": 7.6
+    },
+    {
+      "stock_code": "301018",
+      "stock_name": "申菱环境",
+      "weight": 6.23
+    },
+    {
+      "stock_code": "300604",
+      "stock_name": "长川科技",
+      "weight": 5.98
+    },
+    {
+      "stock_code": "688372",
+      "stock_name": "伟测科技",
+      "weight": 5.5
+    },
+    {
+      "stock_code": "688409",
+      "stock_name": "富创精密",
+      "weight": 5.42
+    },
+    {
+      "stock_code": "300666",
+      "stock_name": "江丰电子",
+      "weight": 5.37
+    },
+    {
+      "stock_code": "688361",
+      "stock_name": "中科飞测",
+      "weight": 4.95
+    },
+    {
+      "stock_code": "688233",
+      "stock_name": "神工股份",
+      "weight": 4.91
+    },
+    {
+      "stock_code": "300308",
+      "stock_name": "中际旭创",
+      "weight": 4.3
+    },
+    {
+      "stock_code": "002536",
+      "stock_name": "飞龙股份",
+      "weight": 3.93
+    },
+    {
+      "stock_code": "688629",
+      "stock_name": "华丰科技",
+      "weight": 3.8
+    },
+    {
+      "stock_code": "603995",
+      "stock_name": "甬金股份",
+      "weight": 2.92
+    },
+    {
+      "stock_code": "002518",
+      "stock_name": "科士达",
+      "weight": 2.79
+    },
+    {
+      "stock_code": "688785",
+      "stock_name": "恒运昌",
+      "weight": 2.03
+    },
+    {
+      "stock_code": "688727",
+      "stock_name": "恒坤新材",
+      "weight": 1.95
+    },
+    {
+      "stock_code": "688603",
+      "stock_name": "天承科技",
+      "weight": 1.08
+    }
+  ],
+  "fetched_at": "2026-05-07 23:13:11",
+  "data_source": "eastmoney"
+}

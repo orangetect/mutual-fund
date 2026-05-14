@@ -1,0 +1,90 @@
+{
+  "fund_code": "018386",
+  "fund_name": "招商中证全指软件ETF发起式联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.49,
+  "parsed_weight": 52.31,
+  "missing_weight": 47.18,
+  "positions": [
+    {
+      "stock_code": "002230",
+      "stock_name": "科大讯飞",
+      "weight": 12.12
+    },
+    {
+      "stock_code": "300033",
+      "stock_name": "同花顺",
+      "weight": 7.28
+    },
+    {
+      "stock_code": "688111",
+      "stock_name": "金山办公",
+      "weight": 6.14
+    },
+    {
+      "stock_code": "002261",
+      "stock_name": "拓维信息",
+      "weight": 4.89
+    },
+    {
+      "stock_code": "600570",
+      "stock_name": "恒生电子",
+      "weight": 4.39
+    },
+    {
+      "stock_code": "601360",
+      "stock_name": "三六零",
+      "weight": 4.25
+    },
+    {
+      "stock_code": "300803",
+      "stock_name": "指南针",
+      "weight": 3.96
+    },
+    {
+      "stock_code": "300339",
+      "stock_name": "润和软件",
+      "weight": 3.5
+    },
+    {
+      "stock_code": "300454",
+      "stock_name": "深信服",
+      "weight": 2.92
+    },
+    {
+      "stock_code": "688568",
+      "stock_name": "中科星图",
+      "weight": 2.79
+    },
+    {
+      "stock_code": "001280",
+      "stock_name": "中国铀业",
+      "weight": 0.02
+    },
+    {
+      "stock_code": "688765",
+      "stock_name": "禾元生物",
+      "weight": 0.02
+    },
+    {
+      "stock_code": "301683",
+      "stock_name": "慧谷新材",
+      "weight": 0.01
+    },
+    {
+      "stock_code": "301682",
+      "stock_name": "宏明电子",
+      "weight": 0.01
+    },
+    {
+      "stock_code": "688818",
+      "stock_name": "电科蓝天",
+      "weight": 0.01
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:19",
+  "data_source": "eastmoney",
+  "original_fund_code": "018386",
+  "etf_target": "159899",
+  "is_etf_link": true
+}

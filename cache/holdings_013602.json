@@ -1,0 +1,90 @@
+{
+  "fund_code": "013602",
+  "fund_name": "国泰中证光伏产业ETF发起联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.29,
+  "parsed_weight": 53.01,
+  "missing_weight": 46.28,
+  "positions": [
+    {
+      "stock_code": "600089",
+      "stock_name": "特变电工",
+      "weight": 10.77
+    },
+    {
+      "stock_code": "601012",
+      "stock_name": "隆基绿能",
+      "weight": 8.55
+    },
+    {
+      "stock_code": "300274",
+      "stock_name": "阳光电源",
+      "weight": 7.45
+    },
+    {
+      "stock_code": "000100",
+      "stock_name": "TCL科技",
+      "weight": 7.13
+    },
+    {
+      "stock_code": "605117",
+      "stock_name": "德业股份",
+      "weight": 3.84
+    },
+    {
+      "stock_code": "600438",
+      "stock_name": "通威股份",
+      "weight": 3.59
+    },
+    {
+      "stock_code": "300757",
+      "stock_name": "罗博特科",
+      "weight": 3.1
+    },
+    {
+      "stock_code": "300751",
+      "stock_name": "迈为股份",
+      "weight": 3.08
+    },
+    {
+      "stock_code": "601877",
+      "stock_name": "正泰电器",
+      "weight": 2.82
+    },
+    {
+      "stock_code": "300724",
+      "stock_name": "捷佳伟创",
+      "weight": 2.36
+    },
+    {
+      "stock_code": "688765",
+      "stock_name": "禾元生物",
+      "weight": 0.12
+    },
+    {
+      "stock_code": "688783",
+      "stock_name": "西安奕材",
+      "weight": 0.09
+    },
+    {
+      "stock_code": "688795",
+      "stock_name": "摩尔线程",
+      "weight": 0.05
+    },
+    {
+      "stock_code": "688802",
+      "stock_name": "沐曦股份",
+      "weight": 0.03
+    },
+    {
+      "stock_code": "001280",
+      "stock_name": "中国铀业",
+      "weight": 0.03
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:25",
+  "data_source": "eastmoney",
+  "original_fund_code": "013602",
+  "etf_target": "159864",
+  "is_etf_link": true
+}

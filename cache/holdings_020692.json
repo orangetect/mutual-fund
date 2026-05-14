@@ -1,0 +1,62 @@
+{
+  "fund_code": "020692",
+  "fund_name": "博时中证全指通信设备指数发起式C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 94.88,
+  "parsed_weight": 65.37,
+  "missing_weight": 29.51,
+  "positions": [
+    {
+      "stock_code": "300502",
+      "stock_name": "新易盛",
+      "weight": 14.27
+    },
+    {
+      "stock_code": "300308",
+      "stock_name": "中际旭创",
+      "weight": 13.02
+    },
+    {
+      "stock_code": "601138",
+      "stock_name": "工业富联",
+      "weight": 9.97
+    },
+    {
+      "stock_code": "300394",
+      "stock_name": "天孚通信",
+      "weight": 6.86
+    },
+    {
+      "stock_code": "000063",
+      "stock_name": "中兴通讯",
+      "weight": 5.1
+    },
+    {
+      "stock_code": "600487",
+      "stock_name": "亨通光电",
+      "weight": 5.07
+    },
+    {
+      "stock_code": "600522",
+      "stock_name": "中天科技",
+      "weight": 4.01
+    },
+    {
+      "stock_code": "300136",
+      "stock_name": "信维通信",
+      "weight": 3.07
+    },
+    {
+      "stock_code": "600498",
+      "stock_name": "烽火通信",
+      "weight": 2.01
+    },
+    {
+      "stock_code": "002281",
+      "stock_name": "光迅科技",
+      "weight": 1.99
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:40",
+  "data_source": "eastmoney"
+}

@@ -1,0 +1,62 @@
+{
+  "fund_code": "010710",
+  "fund_name": "安信医药健康股票C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 89.06,
+  "parsed_weight": 45.04,
+  "missing_weight": 44.02,
+  "positions": [
+    {
+      "stock_code": "01530",
+      "stock_name": "三生制药",
+      "weight": 8.24
+    },
+    {
+      "stock_code": "01801",
+      "stock_name": "信达生物",
+      "weight": 5.68
+    },
+    {
+      "stock_code": "01093",
+      "stock_name": "石药集团",
+      "weight": 5.15
+    },
+    {
+      "stock_code": "688382",
+      "stock_name": "益方生物",
+      "weight": 5.03
+    },
+    {
+      "stock_code": "300677",
+      "stock_name": "英科医疗",
+      "weight": 4.85
+    },
+    {
+      "stock_code": "688621",
+      "stock_name": "阳光诺和",
+      "weight": 4.38
+    },
+    {
+      "stock_code": "688799",
+      "stock_name": "华纳药厂",
+      "weight": 3.31
+    },
+    {
+      "stock_code": "301246",
+      "stock_name": "宏源药业",
+      "weight": 2.91
+    },
+    {
+      "stock_code": "09606",
+      "stock_name": "映恩生物-B",
+      "weight": 2.86
+    },
+    {
+      "stock_code": "002773",
+      "stock_name": "康弘药业",
+      "weight": 2.63
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:33",
+  "data_source": "eastmoney"
+}

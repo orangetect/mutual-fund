@@ -1,0 +1,80 @@
+{
+  "fund_code": "022351",
+  "fund_name": "嘉实中证全指集成电路ETF发起联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.45,
+  "parsed_weight": 52.21,
+  "missing_weight": 47.24,
+  "positions": [
+    {
+      "stock_code": "688256",
+      "stock_name": "寒武纪",
+      "weight": 8.83
+    },
+    {
+      "stock_code": "688041",
+      "stock_name": "海光信息",
+      "weight": 8.32
+    },
+    {
+      "stock_code": "688981",
+      "stock_name": "中芯国际",
+      "weight": 8.0
+    },
+    {
+      "stock_code": "603986",
+      "stock_name": "兆易创新",
+      "weight": 6.76
+    },
+    {
+      "stock_code": "688008",
+      "stock_name": "澜起科技",
+      "weight": 6.11
+    },
+    {
+      "stock_code": "603501",
+      "stock_name": "豪威集团",
+      "weight": 3.42
+    },
+    {
+      "stock_code": "688521",
+      "stock_name": "芯原股份",
+      "weight": 3.19
+    },
+    {
+      "stock_code": "688525",
+      "stock_name": "佰维存储",
+      "weight": 2.95
+    },
+    {
+      "stock_code": "600584",
+      "stock_name": "长电科技",
+      "weight": 2.36
+    },
+    {
+      "stock_code": "001309",
+      "stock_name": "德明利",
+      "weight": 2.22
+    },
+    {
+      "stock_code": "688781",
+      "stock_name": "视涯科技",
+      "weight": 0.03
+    },
+    {
+      "stock_code": "603459",
+      "stock_name": "红板科技",
+      "weight": 0.01
+    },
+    {
+      "stock_code": "688712",
+      "stock_name": "北芯生命",
+      "weight": 0.01
+    }
+  ],
+  "fetched_at": "2026-05-07 23:13:03",
+  "data_source": "eastmoney",
+  "original_fund_code": "022351",
+  "etf_target": "562820",
+  "is_etf_link": true
+}

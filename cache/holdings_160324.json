@@ -1,0 +1,62 @@
+{
+  "fund_code": "160324",
+  "fund_name": "华夏磐晟混合(LOF)",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 93.76,
+  "parsed_weight": 81.74,
+  "missing_weight": 12.02,
+  "positions": [
+    {
+      "stock_code": "688052",
+      "stock_name": "纳芯微",
+      "weight": 9.66
+    },
+    {
+      "stock_code": "300661",
+      "stock_name": "圣邦股份",
+      "weight": 9.65
+    },
+    {
+      "stock_code": "688536",
+      "stock_name": "思瑞浦",
+      "weight": 9.48
+    },
+    {
+      "stock_code": "688368",
+      "stock_name": "晶丰明源",
+      "weight": 8.87
+    },
+    {
+      "stock_code": "688508",
+      "stock_name": "芯朋微",
+      "weight": 8.0
+    },
+    {
+      "stock_code": "688200",
+      "stock_name": "华峰测控",
+      "weight": 7.74
+    },
+    {
+      "stock_code": "688484",
+      "stock_name": "南芯科技",
+      "weight": 7.58
+    },
+    {
+      "stock_code": "603986",
+      "stock_name": "兆易创新",
+      "weight": 7.5
+    },
+    {
+      "stock_code": "688141",
+      "stock_name": "杰华特",
+      "weight": 6.71
+    },
+    {
+      "stock_code": "300373",
+      "stock_name": "扬杰科技",
+      "weight": 6.55
+    }
+  ],
+  "fetched_at": "2026-05-07 23:13:07",
+  "data_source": "eastmoney"
+}

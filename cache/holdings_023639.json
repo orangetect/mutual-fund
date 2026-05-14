@@ -1,0 +1,130 @@
+{
+  "fund_code": "023639",
+  "fund_name": "国泰A股电网设备ETF联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.77,
+  "parsed_weight": 72.07,
+  "missing_weight": 27.7,
+  "positions": [
+    {
+      "stock_code": "600487",
+      "stock_name": "亨通光电",
+      "weight": 9.78
+    },
+    {
+      "stock_code": "002028",
+      "stock_name": "思源电气",
+      "weight": 9.74
+    },
+    {
+      "stock_code": "600406",
+      "stock_name": "国电南瑞",
+      "weight": 9.48
+    },
+    {
+      "stock_code": "600089",
+      "stock_name": "特变电工",
+      "weight": 9.43
+    },
+    {
+      "stock_code": "600522",
+      "stock_name": "中天科技",
+      "weight": 8.24
+    },
+    {
+      "stock_code": "601179",
+      "stock_name": "中国西电",
+      "weight": 3.54
+    },
+    {
+      "stock_code": "600885",
+      "stock_name": "宏发股份",
+      "weight": 3.25
+    },
+    {
+      "stock_code": "603606",
+      "stock_name": "东方电缆",
+      "weight": 2.52
+    },
+    {
+      "stock_code": "600577",
+      "stock_name": "精达股份",
+      "weight": 2.44
+    },
+    {
+      "stock_code": "601126",
+      "stock_name": "四方股份",
+      "weight": 2.17
+    },
+    {
+      "stock_code": "000400",
+      "stock_name": "许继电气",
+      "weight": 1.81
+    },
+    {
+      "stock_code": "600550",
+      "stock_name": "保变电气",
+      "weight": 1.25
+    },
+    {
+      "stock_code": "300638",
+      "stock_name": "广和通",
+      "weight": 1.15
+    },
+    {
+      "stock_code": "002276",
+      "stock_name": "万马股份",
+      "weight": 1.07
+    },
+    {
+      "stock_code": "002498",
+      "stock_name": "汉缆股份",
+      "weight": 1.03
+    },
+    {
+      "stock_code": "002121",
+      "stock_name": "科陆电子",
+      "weight": 0.85
+    },
+    {
+      "stock_code": "600268",
+      "stock_name": "国电南自",
+      "weight": 0.79
+    },
+    {
+      "stock_code": "300319",
+      "stock_name": "麦捷科技",
+      "weight": 0.75
+    },
+    {
+      "stock_code": "600590",
+      "stock_name": "泰豪科技",
+      "weight": 0.72
+    },
+    {
+      "stock_code": "300222",
+      "stock_name": "科大智能",
+      "weight": 0.67
+    },
+    {
+      "stock_code": "300252",
+      "stock_name": "金信诺",
+      "weight": 0.66
+    },
+    {
+      "stock_code": "300153",
+      "stock_name": "科泰电源",
+      "weight": 0.54
+    },
+    {
+      "stock_code": "001382",
+      "stock_name": "新亚电缆",
+      "weight": 0.19
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:30",
+  "data_source": "eastmoney",
+  "original_fund_code": "023639",
+  "etf_target": "561380",
+  "is_etf_link": true
+}

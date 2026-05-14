@@ -1,0 +1,90 @@
+{
+  "fund_code": "018028",
+  "fund_name": "嘉实中证高端装备细分50ETF发起联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.75,
+  "parsed_weight": 45.49,
+  "missing_weight": 54.26,
+  "positions": [
+    {
+      "stock_code": "600893",
+      "stock_name": "航发动力",
+      "weight": 6.78
+    },
+    {
+      "stock_code": "600879",
+      "stock_name": "航天电子",
+      "weight": 6.21
+    },
+    {
+      "stock_code": "600118",
+      "stock_name": "中国卫星",
+      "weight": 5.12
+    },
+    {
+      "stock_code": "002179",
+      "stock_name": "中航光电",
+      "weight": 4.54
+    },
+    {
+      "stock_code": "600760",
+      "stock_name": "中航沈飞",
+      "weight": 4.42
+    },
+    {
+      "stock_code": "300395",
+      "stock_name": "菲利华",
+      "weight": 4.05
+    },
+    {
+      "stock_code": "000547",
+      "stock_name": "航天发展",
+      "weight": 3.85
+    },
+    {
+      "stock_code": "000768",
+      "stock_name": "中航西飞",
+      "weight": 3.63
+    },
+    {
+      "stock_code": "688122",
+      "stock_name": "西部超导",
+      "weight": 3.41
+    },
+    {
+      "stock_code": "600372",
+      "stock_name": "中航机载",
+      "weight": 3.33
+    },
+    {
+      "stock_code": "688795",
+      "stock_name": "摩尔线程",
+      "weight": 0.1
+    },
+    {
+      "stock_code": "688790",
+      "stock_name": "昂瑞微",
+      "weight": 0.02
+    },
+    {
+      "stock_code": "688781",
+      "stock_name": "视涯科技",
+      "weight": 0.01
+    },
+    {
+      "stock_code": "001280",
+      "stock_name": "中国铀业",
+      "weight": 0.01
+    },
+    {
+      "stock_code": "301683",
+      "stock_name": "慧谷新材",
+      "weight": 0.01
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:35",
+  "data_source": "eastmoney",
+  "original_fund_code": "018028",
+  "etf_target": "159638",
+  "is_etf_link": true
+}

@@ -1,0 +1,80 @@
+{
+  "fund_code": "017193",
+  "fund_name": "天弘中证工业有色金属主题ETF发起联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.77,
+  "parsed_weight": 58.45,
+  "missing_weight": 41.32,
+  "positions": [
+    {
+      "stock_code": "603993",
+      "stock_name": "洛阳钼业",
+      "weight": 11.0
+    },
+    {
+      "stock_code": "600111",
+      "stock_name": "北方稀土",
+      "weight": 8.86
+    },
+    {
+      "stock_code": "601600",
+      "stock_name": "中国铝业",
+      "weight": 6.64
+    },
+    {
+      "stock_code": "000807",
+      "stock_name": "云铝股份",
+      "weight": 4.74
+    },
+    {
+      "stock_code": "600549",
+      "stock_name": "厦门钨业",
+      "weight": 4.54
+    },
+    {
+      "stock_code": "000426",
+      "stock_name": "兴业银锡",
+      "weight": 4.2
+    },
+    {
+      "stock_code": "002532",
+      "stock_name": "天山铝业",
+      "weight": 3.61
+    },
+    {
+      "stock_code": "000933",
+      "stock_name": "神火股份",
+      "weight": 3.56
+    },
+    {
+      "stock_code": "000630",
+      "stock_name": "铜陵有色",
+      "weight": 3.43
+    },
+    {
+      "stock_code": "600673",
+      "stock_name": "东阳光",
+      "weight": 3.35
+    },
+    {
+      "stock_code": "600362",
+      "stock_name": "江西铜业",
+      "weight": 1.59
+    },
+    {
+      "stock_code": "600489",
+      "stock_name": "中金黄金",
+      "weight": 1.5
+    },
+    {
+      "stock_code": "601168",
+      "stock_name": "西部矿业",
+      "weight": 1.43
+    }
+  ],
+  "fetched_at": "2026-05-07 23:10:54",
+  "data_source": "eastmoney",
+  "original_fund_code": "017193",
+  "etf_target": "159157",
+  "is_etf_link": true
+}

@@ -1,0 +1,62 @@
+{
+  "fund_code": "018185",
+  "fund_name": "万家先进制造混合发起式C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 74.51,
+  "parsed_weight": 40.49,
+  "missing_weight": 34.02,
+  "positions": [
+    {
+      "stock_code": "002179",
+      "stock_name": "中航光电",
+      "weight": 6.41
+    },
+    {
+      "stock_code": "600760",
+      "stock_name": "中航沈飞",
+      "weight": 6.14
+    },
+    {
+      "stock_code": "600482",
+      "stock_name": "中国动力",
+      "weight": 4.31
+    },
+    {
+      "stock_code": "920394",
+      "stock_name": "民士达",
+      "weight": 4.01
+    },
+    {
+      "stock_code": "603606",
+      "stock_name": "东方电缆",
+      "weight": 3.65
+    },
+    {
+      "stock_code": "601615",
+      "stock_name": "明阳智能",
+      "weight": 3.43
+    },
+    {
+      "stock_code": "000807",
+      "stock_name": "云铝股份",
+      "weight": 3.17
+    },
+    {
+      "stock_code": "002465",
+      "stock_name": "海格通信",
+      "weight": 3.16
+    },
+    {
+      "stock_code": "600150",
+      "stock_name": "中国船舶",
+      "weight": 3.12
+    },
+    {
+      "stock_code": "300337",
+      "stock_name": "银邦股份",
+      "weight": 3.09
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:34",
+  "data_source": "eastmoney"
+}

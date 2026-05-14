@@ -1,0 +1,62 @@
+{
+  "fund_code": "009854",
+  "fund_name": "中加优势企业混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 85.47,
+  "parsed_weight": 63.94,
+  "missing_weight": 21.53,
+  "positions": [
+    {
+      "stock_code": "688270",
+      "stock_name": "ST臻镭",
+      "weight": 9.44
+    },
+    {
+      "stock_code": "300136",
+      "stock_name": "信维通信",
+      "weight": 9.22
+    },
+    {
+      "stock_code": "600498",
+      "stock_name": "烽火通信",
+      "weight": 7.9
+    },
+    {
+      "stock_code": "300751",
+      "stock_name": "迈为股份",
+      "weight": 7.41
+    },
+    {
+      "stock_code": "301005",
+      "stock_name": "超捷股份",
+      "weight": 6.4
+    },
+    {
+      "stock_code": "688387",
+      "stock_name": "信科移动",
+      "weight": 5.38
+    },
+    {
+      "stock_code": "002149",
+      "stock_name": "西部材料",
+      "weight": 5.23
+    },
+    {
+      "stock_code": "000338",
+      "stock_name": "潍柴动力",
+      "weight": 4.78
+    },
+    {
+      "stock_code": "600879",
+      "stock_name": "航天电子",
+      "weight": 4.48
+    },
+    {
+      "stock_code": "002342",
+      "stock_name": "巨力索具",
+      "weight": 3.7
+    }
+  ],
+  "fetched_at": "2026-05-07 23:13:52",
+  "data_source": "eastmoney"
+}

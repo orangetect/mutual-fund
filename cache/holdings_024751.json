@@ -1,0 +1,87 @@
+{
+  "fund_code": "024751",
+  "fund_name": "兴业上证科创板人工智能指数C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 92.05,
+  "parsed_weight": 62.22,
+  "missing_weight": 29.83,
+  "positions": [
+    {
+      "stock_code": "688521",
+      "stock_name": "芯原股份",
+      "weight": 9.39
+    },
+    {
+      "stock_code": "688256",
+      "stock_name": "寒武纪",
+      "weight": 9.34
+    },
+    {
+      "stock_code": "688111",
+      "stock_name": "金山办公",
+      "weight": 8.89
+    },
+    {
+      "stock_code": "688008",
+      "stock_name": "澜起科技",
+      "weight": 8.82
+    },
+    {
+      "stock_code": "688099",
+      "stock_name": "晶晨股份",
+      "weight": 4.84
+    },
+    {
+      "stock_code": "688385",
+      "stock_name": "复旦微电",
+      "weight": 4.55
+    },
+    {
+      "stock_code": "688568",
+      "stock_name": "中科星图",
+      "weight": 4.52
+    },
+    {
+      "stock_code": "688169",
+      "stock_name": "石头科技",
+      "weight": 4.51
+    },
+    {
+      "stock_code": "688608",
+      "stock_name": "恒玄科技",
+      "weight": 3.77
+    },
+    {
+      "stock_code": "688343",
+      "stock_name": "云天励飞",
+      "weight": 3.42
+    },
+    {
+      "stock_code": "688795",
+      "stock_name": "摩尔线程",
+      "weight": 0.05
+    },
+    {
+      "stock_code": "688802",
+      "stock_name": "沐曦股份",
+      "weight": 0.04
+    },
+    {
+      "stock_code": "688781",
+      "stock_name": "视涯科技",
+      "weight": 0.03
+    },
+    {
+      "stock_code": "688813",
+      "stock_name": "泰金新能",
+      "weight": 0.03
+    },
+    {
+      "stock_code": "688818",
+      "stock_name": "电科蓝天",
+      "weight": 0.02
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:29",
+  "data_source": "eastmoney"
+}

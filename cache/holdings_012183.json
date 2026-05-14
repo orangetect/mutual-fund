@@ -1,0 +1,62 @@
+{
+  "fund_code": "012183",
+  "fund_name": "广发沪港深精选混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 92.68,
+  "parsed_weight": 56.82,
+  "missing_weight": 35.86,
+  "positions": [
+    {
+      "stock_code": "300454",
+      "stock_name": "深信服",
+      "weight": 8.41
+    },
+    {
+      "stock_code": "300364",
+      "stock_name": "中文在线",
+      "weight": 6.68
+    },
+    {
+      "stock_code": "01357",
+      "stock_name": "美图公司",
+      "weight": 6.25
+    },
+    {
+      "stock_code": "03738",
+      "stock_name": "阜博集团",
+      "weight": 5.84
+    },
+    {
+      "stock_code": "002315",
+      "stock_name": "焦点科技",
+      "weight": 5.75
+    },
+    {
+      "stock_code": "603171",
+      "stock_name": "税友股份",
+      "weight": 5.55
+    },
+    {
+      "stock_code": "300170",
+      "stock_name": "汉得信息",
+      "weight": 5.09
+    },
+    {
+      "stock_code": "002153",
+      "stock_name": "石基信息",
+      "weight": 4.59
+    },
+    {
+      "stock_code": "002558",
+      "stock_name": "巨人网络",
+      "weight": 4.46
+    },
+    {
+      "stock_code": "688365",
+      "stock_name": "光云科技",
+      "weight": 4.2
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:18",
+  "data_source": "eastmoney"
+}

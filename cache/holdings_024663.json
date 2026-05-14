@@ -1,0 +1,70 @@
+{
+  "fund_code": "024663",
+  "fund_name": "富国创业板人工智能ETF发起式联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.64,
+  "parsed_weight": 61.4,
+  "missing_weight": 38.24,
+  "positions": [
+    {
+      "stock_code": "300502",
+      "stock_name": "新易盛",
+      "weight": 15.26
+    },
+    {
+      "stock_code": "300308",
+      "stock_name": "中际旭创",
+      "weight": 13.92
+    },
+    {
+      "stock_code": "300394",
+      "stock_name": "天孚通信",
+      "weight": 9.7
+    },
+    {
+      "stock_code": "300442",
+      "stock_name": "润泽科技",
+      "weight": 4.02
+    },
+    {
+      "stock_code": "300058",
+      "stock_name": "蓝色光标",
+      "weight": 3.89
+    },
+    {
+      "stock_code": "300857",
+      "stock_name": "协创数据",
+      "weight": 3.43
+    },
+    {
+      "stock_code": "300418",
+      "stock_name": "昆仑万维",
+      "weight": 3.05
+    },
+    {
+      "stock_code": "300223",
+      "stock_name": "北京君正",
+      "weight": 2.6
+    },
+    {
+      "stock_code": "300017",
+      "stock_name": "网宿科技",
+      "weight": 2.59
+    },
+    {
+      "stock_code": "300033",
+      "stock_name": "同花顺",
+      "weight": 2.52
+    },
+    {
+      "stock_code": "300287",
+      "stock_name": "飞利信",
+      "weight": 0.42
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:30",
+  "data_source": "eastmoney",
+  "original_fund_code": "024663",
+  "etf_target": "159246",
+  "is_etf_link": true
+}

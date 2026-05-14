@@ -1,0 +1,62 @@
+{
+  "fund_code": "019235",
+  "fund_name": "华富策略精选混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 92.95,
+  "parsed_weight": 80.04,
+  "missing_weight": 12.91,
+  "positions": [
+    {
+      "stock_code": "002460",
+      "stock_name": "赣锋锂业",
+      "weight": 10.4
+    },
+    {
+      "stock_code": "002738",
+      "stock_name": "中矿资源",
+      "weight": 9.92
+    },
+    {
+      "stock_code": "002192",
+      "stock_name": "融捷股份",
+      "weight": 9.64
+    },
+    {
+      "stock_code": "002466",
+      "stock_name": "天齐锂业",
+      "weight": 9.38
+    },
+    {
+      "stock_code": "002756",
+      "stock_name": "永兴材料",
+      "weight": 8.27
+    },
+    {
+      "stock_code": "000792",
+      "stock_name": "盐湖股份",
+      "weight": 7.2
+    },
+    {
+      "stock_code": "300390",
+      "stock_name": "天华新能",
+      "weight": 6.94
+    },
+    {
+      "stock_code": "603799",
+      "stock_name": "华友钴业",
+      "weight": 6.64
+    },
+    {
+      "stock_code": "002240",
+      "stock_name": "盛新锂能",
+      "weight": 6.5
+    },
+    {
+      "stock_code": "000688",
+      "stock_name": "国城矿业",
+      "weight": 5.15
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:41",
+  "data_source": "eastmoney"
+}

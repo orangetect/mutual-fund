@@ -1,0 +1,62 @@
+{
+  "fund_code": "014766",
+  "fund_name": "中欧碳中和混合发起C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 90.73,
+  "parsed_weight": 53.09,
+  "missing_weight": 37.64,
+  "positions": [
+    {
+      "stock_code": "300750",
+      "stock_name": "宁德时代",
+      "weight": 9.85
+    },
+    {
+      "stock_code": "605117",
+      "stock_name": "德业股份",
+      "weight": 6.73
+    },
+    {
+      "stock_code": "300274",
+      "stock_name": "阳光电源",
+      "weight": 6.43
+    },
+    {
+      "stock_code": "300390",
+      "stock_name": "天华新能",
+      "weight": 4.99
+    },
+    {
+      "stock_code": "000973",
+      "stock_name": "佛塑科技",
+      "weight": 4.69
+    },
+    {
+      "stock_code": "002850",
+      "stock_name": "科达利",
+      "weight": 4.58
+    },
+    {
+      "stock_code": "002738",
+      "stock_name": "中矿资源",
+      "weight": 4.44
+    },
+    {
+      "stock_code": "000688",
+      "stock_name": "国城矿业",
+      "weight": 3.98
+    },
+    {
+      "stock_code": "002709",
+      "stock_name": "天赐材料",
+      "weight": 3.93
+    },
+    {
+      "stock_code": "002812",
+      "stock_name": "恩捷股份",
+      "weight": 3.47
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:42",
+  "data_source": "eastmoney"
+}

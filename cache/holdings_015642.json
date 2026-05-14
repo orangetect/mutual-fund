@@ -1,0 +1,72 @@
+{
+  "fund_code": "015642",
+  "fund_name": "银华数字经济股票发起式C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 91.42,
+  "parsed_weight": 61.28,
+  "missing_weight": 30.14,
+  "positions": [
+    {
+      "stock_code": "002865",
+      "stock_name": "钧达股份",
+      "weight": 7.97
+    },
+    {
+      "stock_code": "601872",
+      "stock_name": "招商轮船",
+      "weight": 6.35
+    },
+    {
+      "stock_code": "600026",
+      "stock_name": "中远海能",
+      "weight": 6.11
+    },
+    {
+      "stock_code": "688726",
+      "stock_name": "拉普拉斯",
+      "weight": 5.86
+    },
+    {
+      "stock_code": "688717",
+      "stock_name": "艾罗能源",
+      "weight": 5.62
+    },
+    {
+      "stock_code": "605117",
+      "stock_name": "德业股份",
+      "weight": 5.5
+    },
+    {
+      "stock_code": "688556",
+      "stock_name": "高测股份",
+      "weight": 5.48
+    },
+    {
+      "stock_code": "300842",
+      "stock_name": "帝科股份",
+      "weight": 5.36
+    },
+    {
+      "stock_code": "688035",
+      "stock_name": "德邦科技",
+      "weight": 5.07
+    },
+    {
+      "stock_code": "002623",
+      "stock_name": "亚玛顿",
+      "weight": 5.05
+    },
+    {
+      "stock_code": "02865",
+      "stock_name": "钧达股份",
+      "weight": 1.75
+    },
+    {
+      "stock_code": "01138",
+      "stock_name": "中远海能",
+      "weight": 1.16
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:18",
+  "data_source": "eastmoney"
+}

@@ -1,0 +1,62 @@
+{
+  "fund_code": "025949",
+  "fund_name": "诺安研究精选股票C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 92.84,
+  "parsed_weight": 32.66,
+  "missing_weight": 60.18,
+  "positions": [
+    {
+      "stock_code": "600893",
+      "stock_name": "航发动力",
+      "weight": 3.65
+    },
+    {
+      "stock_code": "600498",
+      "stock_name": "烽火通信",
+      "weight": 3.62
+    },
+    {
+      "stock_code": "688387",
+      "stock_name": "信科移动",
+      "weight": 3.41
+    },
+    {
+      "stock_code": "002025",
+      "stock_name": "航天电器",
+      "weight": 3.33
+    },
+    {
+      "stock_code": "688818",
+      "stock_name": "电科蓝天",
+      "weight": 3.3
+    },
+    {
+      "stock_code": "301005",
+      "stock_name": "超捷股份",
+      "weight": 3.19
+    },
+    {
+      "stock_code": "300900",
+      "stock_name": "广联航空",
+      "weight": 3.16
+    },
+    {
+      "stock_code": "688568",
+      "stock_name": "中科星图",
+      "weight": 3.03
+    },
+    {
+      "stock_code": "300102",
+      "stock_name": "乾照光电",
+      "weight": 3.02
+    },
+    {
+      "stock_code": "600391",
+      "stock_name": "航发科技",
+      "weight": 2.95
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:07",
+  "data_source": "eastmoney"
+}

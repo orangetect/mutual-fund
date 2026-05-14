@@ -1,0 +1,65 @@
+{
+  "fund_code": "019671",
+  "fund_name": "广发港股创新药ETF联接(QDII)C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.07,
+  "parsed_weight": 70.32,
+  "missing_weight": 28.75,
+  "positions": [
+    {
+      "stock_code": "01801",
+      "stock_name": "信达生物",
+      "weight": 10.32
+    },
+    {
+      "stock_code": "09926",
+      "stock_name": "康方生物",
+      "weight": 9.33
+    },
+    {
+      "stock_code": "06160",
+      "stock_name": "百济神州",
+      "weight": 9.21
+    },
+    {
+      "stock_code": "02269",
+      "stock_name": "药明生物",
+      "weight": 8.32
+    },
+    {
+      "stock_code": "01093",
+      "stock_name": "石药集团",
+      "weight": 7.15
+    },
+    {
+      "stock_code": "01177",
+      "stock_name": "中国生物制药",
+      "weight": 6.47
+    },
+    {
+      "stock_code": "03692",
+      "stock_name": "翰森制药",
+      "weight": 6.22
+    },
+    {
+      "stock_code": "02359",
+      "stock_name": "药明康德",
+      "weight": 5.84
+    },
+    {
+      "stock_code": "01530",
+      "stock_name": "三生制药",
+      "weight": 4.48
+    },
+    {
+      "stock_code": "02228",
+      "stock_name": "晶泰控股",
+      "weight": 2.98
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:32",
+  "data_source": "eastmoney",
+  "original_fund_code": "019671",
+  "etf_target": "513120",
+  "is_etf_link": true
+}

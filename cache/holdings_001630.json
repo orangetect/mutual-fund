@@ -1,0 +1,90 @@
+{
+  "fund_code": "001630",
+  "fund_name": "天弘中证计算机ETF联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.69,
+  "parsed_weight": 46.18,
+  "missing_weight": 53.51,
+  "positions": [
+    {
+      "stock_code": "603019",
+      "stock_name": "中科曙光",
+      "weight": 7.31
+    },
+    {
+      "stock_code": "002415",
+      "stock_name": "海康威视",
+      "weight": 7.09
+    },
+    {
+      "stock_code": "002230",
+      "stock_name": "科大讯飞",
+      "weight": 6.81
+    },
+    {
+      "stock_code": "300442",
+      "stock_name": "润泽科技",
+      "weight": 4.2
+    },
+    {
+      "stock_code": "300033",
+      "stock_name": "同花顺",
+      "weight": 4.03
+    },
+    {
+      "stock_code": "000977",
+      "stock_name": "浪潮信息",
+      "weight": 3.68
+    },
+    {
+      "stock_code": "688111",
+      "stock_name": "金山办公",
+      "weight": 3.41
+    },
+    {
+      "stock_code": "300857",
+      "stock_name": "协创数据",
+      "weight": 3.21
+    },
+    {
+      "stock_code": "000938",
+      "stock_name": "紫光股份",
+      "weight": 3.17
+    },
+    {
+      "stock_code": "301308",
+      "stock_name": "江波龙",
+      "weight": 3.17
+    },
+    {
+      "stock_code": "688795",
+      "stock_name": "摩尔线程",
+      "weight": 0.05
+    },
+    {
+      "stock_code": "688802",
+      "stock_name": "沐曦股份",
+      "weight": 0.02
+    },
+    {
+      "stock_code": "688783",
+      "stock_name": "西安奕材",
+      "weight": 0.01
+    },
+    {
+      "stock_code": "688765",
+      "stock_name": "禾元生物",
+      "weight": 0.01
+    },
+    {
+      "stock_code": "688781",
+      "stock_name": "视涯科技",
+      "weight": 0.01
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:18",
+  "data_source": "eastmoney",
+  "original_fund_code": "001630",
+  "etf_target": "159998",
+  "is_etf_link": true
+}

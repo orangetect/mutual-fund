@@ -1,0 +1,65 @@
+{
+  "fund_code": "020629",
+  "fund_name": "汇添富科创芯片ETF联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.55,
+  "parsed_weight": 60.72,
+  "missing_weight": 38.83,
+  "positions": [
+    {
+      "stock_code": "688981",
+      "stock_name": "中芯国际",
+      "weight": 9.76
+    },
+    {
+      "stock_code": "688041",
+      "stock_name": "海光信息",
+      "weight": 9.62
+    },
+    {
+      "stock_code": "688256",
+      "stock_name": "寒武纪",
+      "weight": 9.53
+    },
+    {
+      "stock_code": "688008",
+      "stock_name": "澜起科技",
+      "weight": 7.77
+    },
+    {
+      "stock_code": "688012",
+      "stock_name": "中微公司",
+      "weight": 7.27
+    },
+    {
+      "stock_code": "688521",
+      "stock_name": "芯原股份",
+      "weight": 4.03
+    },
+    {
+      "stock_code": "688525",
+      "stock_name": "佰维存储",
+      "weight": 3.75
+    },
+    {
+      "stock_code": "688072",
+      "stock_name": "拓荆科技",
+      "weight": 3.38
+    },
+    {
+      "stock_code": "688498",
+      "stock_name": "源杰科技",
+      "weight": 3.27
+    },
+    {
+      "stock_code": "688347",
+      "stock_name": "华虹公司",
+      "weight": 2.34
+    }
+  ],
+  "fetched_at": "2026-05-07 23:12:36",
+  "data_source": "eastmoney",
+  "original_fund_code": "020629",
+  "etf_target": "588750",
+  "is_etf_link": true
+}

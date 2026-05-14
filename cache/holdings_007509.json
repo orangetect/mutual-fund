@@ -1,0 +1,62 @@
+{
+  "fund_code": "007509",
+  "fund_name": "华商润丰灵活配置混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 93.79,
+  "parsed_weight": 27.92,
+  "missing_weight": 65.87,
+  "positions": [
+    {
+      "stock_code": "600029",
+      "stock_name": "南方航空",
+      "weight": 3.29
+    },
+    {
+      "stock_code": "601111",
+      "stock_name": "中国国航",
+      "weight": 3.28
+    },
+    {
+      "stock_code": "600115",
+      "stock_name": "中国东航",
+      "weight": 3.27
+    },
+    {
+      "stock_code": "601021",
+      "stock_name": "春秋航空",
+      "weight": 3.07
+    },
+    {
+      "stock_code": "002050",
+      "stock_name": "三花智控",
+      "weight": 2.69
+    },
+    {
+      "stock_code": "002273",
+      "stock_name": "水晶光电",
+      "weight": 2.65
+    },
+    {
+      "stock_code": "002475",
+      "stock_name": "立讯精密",
+      "weight": 2.59
+    },
+    {
+      "stock_code": "600309",
+      "stock_name": "万华化学",
+      "weight": 2.56
+    },
+    {
+      "stock_code": "603885",
+      "stock_name": "吉祥航空",
+      "weight": 2.26
+    },
+    {
+      "stock_code": "600346",
+      "stock_name": "恒力石化",
+      "weight": 2.26
+    }
+  ],
+  "fetched_at": "2026-05-14 14:05:00",
+  "data_source": "eastmoney"
+}

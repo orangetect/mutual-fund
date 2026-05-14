@@ -1,0 +1,62 @@
+{
+  "fund_code": "018075",
+  "fund_name": "长盛航天海工混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 94.05,
+  "parsed_weight": 44.46,
+  "missing_weight": 49.59,
+  "positions": [
+    {
+      "stock_code": "688375",
+      "stock_name": "国博电子",
+      "weight": 5.14
+    },
+    {
+      "stock_code": "688543",
+      "stock_name": "国科军工",
+      "weight": 4.99
+    },
+    {
+      "stock_code": "688231",
+      "stock_name": "隆达股份",
+      "weight": 4.61
+    },
+    {
+      "stock_code": "600764",
+      "stock_name": "中国海防",
+      "weight": 4.61
+    },
+    {
+      "stock_code": "688636",
+      "stock_name": "智明达",
+      "weight": 4.51
+    },
+    {
+      "stock_code": "300593",
+      "stock_name": "新雷能",
+      "weight": 4.43
+    },
+    {
+      "stock_code": "300810",
+      "stock_name": "中科海讯",
+      "weight": 4.28
+    },
+    {
+      "stock_code": "688563",
+      "stock_name": "航材股份",
+      "weight": 4.1
+    },
+    {
+      "stock_code": "600893",
+      "stock_name": "航发动力",
+      "weight": 4.03
+    },
+    {
+      "stock_code": "688239",
+      "stock_name": "航宇科技",
+      "weight": 3.76
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:35",
+  "data_source": "eastmoney"
+}

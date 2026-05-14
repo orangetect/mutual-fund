@@ -1,0 +1,87 @@
+{
+  "fund_code": "021302",
+  "fund_name": "银河中证机器人指数发起式C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 93.38,
+  "parsed_weight": 51.03,
+  "missing_weight": 42.35,
+  "positions": [
+    {
+      "stock_code": "002230",
+      "stock_name": "科大讯飞",
+      "weight": 9.4
+    },
+    {
+      "stock_code": "300124",
+      "stock_name": "汇川技术",
+      "weight": 9.04
+    },
+    {
+      "stock_code": "601689",
+      "stock_name": "拓普集团",
+      "weight": 6.1
+    },
+    {
+      "stock_code": "002008",
+      "stock_name": "大族激光",
+      "weight": 6.02
+    },
+    {
+      "stock_code": "688777",
+      "stock_name": "中控技术",
+      "weight": 5.02
+    },
+    {
+      "stock_code": "002236",
+      "stock_name": "大华股份",
+      "weight": 4.1
+    },
+    {
+      "stock_code": "688169",
+      "stock_name": "石头科技",
+      "weight": 3.05
+    },
+    {
+      "stock_code": "002472",
+      "stock_name": "双环传动",
+      "weight": 3.0
+    },
+    {
+      "stock_code": "688017",
+      "stock_name": "绿的谐波",
+      "weight": 2.93
+    },
+    {
+      "stock_code": "688343",
+      "stock_name": "云天励飞",
+      "weight": 2.3
+    },
+    {
+      "stock_code": "001280",
+      "stock_name": "中国铀业",
+      "weight": 0.02
+    },
+    {
+      "stock_code": "301683",
+      "stock_name": "慧谷新材",
+      "weight": 0.02
+    },
+    {
+      "stock_code": "301696",
+      "stock_name": "三瑞智能",
+      "weight": 0.01
+    },
+    {
+      "stock_code": "603459",
+      "stock_name": "红板科技",
+      "weight": 0.01
+    },
+    {
+      "stock_code": "301682",
+      "stock_name": "宏明电子",
+      "weight": 0.01
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:24",
+  "data_source": "eastmoney"
+}

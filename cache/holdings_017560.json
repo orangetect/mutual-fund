@@ -1,0 +1,65 @@
+{
+  "fund_code": "017560",
+  "fund_name": "华安上证科创板芯片ETF发起式联接C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 99.15,
+  "parsed_weight": 60.49,
+  "missing_weight": 38.66,
+  "positions": [
+    {
+      "stock_code": "688981",
+      "stock_name": "中芯国际",
+      "weight": 9.73
+    },
+    {
+      "stock_code": "688041",
+      "stock_name": "海光信息",
+      "weight": 9.59
+    },
+    {
+      "stock_code": "688256",
+      "stock_name": "寒武纪",
+      "weight": 9.49
+    },
+    {
+      "stock_code": "688008",
+      "stock_name": "澜起科技",
+      "weight": 7.74
+    },
+    {
+      "stock_code": "688012",
+      "stock_name": "中微公司",
+      "weight": 7.22
+    },
+    {
+      "stock_code": "688521",
+      "stock_name": "芯原股份",
+      "weight": 4.02
+    },
+    {
+      "stock_code": "688525",
+      "stock_name": "佰维存储",
+      "weight": 3.74
+    },
+    {
+      "stock_code": "688072",
+      "stock_name": "拓荆科技",
+      "weight": 3.36
+    },
+    {
+      "stock_code": "688498",
+      "stock_name": "源杰科技",
+      "weight": 3.27
+    },
+    {
+      "stock_code": "688347",
+      "stock_name": "华虹公司",
+      "weight": 2.33
+    }
+  ],
+  "fetched_at": "2026-05-07 23:12:41",
+  "data_source": "eastmoney",
+  "original_fund_code": "017560",
+  "etf_target": "588290",
+  "is_etf_link": true
+}

@@ -1,0 +1,62 @@
+{
+  "fund_code": "290014",
+  "fund_name": "泰信现代服务业混合",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 91.48,
+  "parsed_weight": 57.16,
+  "missing_weight": 34.32,
+  "positions": [
+    {
+      "stock_code": "300390",
+      "stock_name": "天华新能",
+      "weight": 6.32
+    },
+    {
+      "stock_code": "002709",
+      "stock_name": "天赐材料",
+      "weight": 6.12
+    },
+    {
+      "stock_code": "002497",
+      "stock_name": "雅化集团",
+      "weight": 6.07
+    },
+    {
+      "stock_code": "300750",
+      "stock_name": "宁德时代",
+      "weight": 6.02
+    },
+    {
+      "stock_code": "688778",
+      "stock_name": "厦钨新能",
+      "weight": 5.72
+    },
+    {
+      "stock_code": "600499",
+      "stock_name": "科达制造",
+      "weight": 5.57
+    },
+    {
+      "stock_code": "300073",
+      "stock_name": "当升科技",
+      "weight": 5.52
+    },
+    {
+      "stock_code": "300014",
+      "stock_name": "亿纬锂能",
+      "weight": 5.36
+    },
+    {
+      "stock_code": "002738",
+      "stock_name": "中矿资源",
+      "weight": 5.32
+    },
+    {
+      "stock_code": "002460",
+      "stock_name": "赣锋锂业",
+      "weight": 5.14
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:41",
+  "data_source": "eastmoney"
+}

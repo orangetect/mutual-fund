@@ -1,0 +1,62 @@
+{
+  "fund_code": "014143",
+  "fund_name": "银河创新成长混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 92.64,
+  "parsed_weight": 82.62,
+  "missing_weight": 10.02,
+  "positions": [
+    {
+      "stock_code": "688012",
+      "stock_name": "中微公司",
+      "weight": 9.65
+    },
+    {
+      "stock_code": "688256",
+      "stock_name": "寒武纪",
+      "weight": 9.33
+    },
+    {
+      "stock_code": "688347",
+      "stock_name": "华虹公司",
+      "weight": 9.14
+    },
+    {
+      "stock_code": "688041",
+      "stock_name": "海光信息",
+      "weight": 8.91
+    },
+    {
+      "stock_code": "688981",
+      "stock_name": "中芯国际",
+      "weight": 8.84
+    },
+    {
+      "stock_code": "603986",
+      "stock_name": "兆易创新",
+      "weight": 8.6
+    },
+    {
+      "stock_code": "688008",
+      "stock_name": "澜起科技",
+      "weight": 8.51
+    },
+    {
+      "stock_code": "002371",
+      "stock_name": "北方华创",
+      "weight": 7.72
+    },
+    {
+      "stock_code": "600584",
+      "stock_name": "长电科技",
+      "weight": 6.69
+    },
+    {
+      "stock_code": "688385",
+      "stock_name": "复旦微电",
+      "weight": 5.23
+    }
+  ],
+  "fetched_at": "2026-05-07 23:11:48",
+  "data_source": "eastmoney"
+}

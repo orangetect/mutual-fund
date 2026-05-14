@@ -1,0 +1,62 @@
+{
+  "fund_code": "020982",
+  "fund_name": "华安国证机器人产业指数发起式C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 94.23,
+  "parsed_weight": 35.87,
+  "missing_weight": 58.36,
+  "positions": [
+    {
+      "stock_code": "688017",
+      "stock_name": "绿的谐波",
+      "weight": 5.98
+    },
+    {
+      "stock_code": "002472",
+      "stock_name": "双环传动",
+      "weight": 4.43
+    },
+    {
+      "stock_code": "300024",
+      "stock_name": "机器人",
+      "weight": 4.19
+    },
+    {
+      "stock_code": "688169",
+      "stock_name": "石头科技",
+      "weight": 3.93
+    },
+    {
+      "stock_code": "603486",
+      "stock_name": "科沃斯",
+      "weight": 3.07
+    },
+    {
+      "stock_code": "300432",
+      "stock_name": "富临精工",
+      "weight": 3.07
+    },
+    {
+      "stock_code": "002230",
+      "stock_name": "科大讯飞",
+      "weight": 2.9
+    },
+    {
+      "stock_code": "002050",
+      "stock_name": "三花智控",
+      "weight": 2.8
+    },
+    {
+      "stock_code": "300124",
+      "stock_name": "汇川技术",
+      "weight": 2.79
+    },
+    {
+      "stock_code": "603728",
+      "stock_name": "鸣志电器",
+      "weight": 2.71
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:25",
+  "data_source": "eastmoney"
+}

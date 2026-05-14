@@ -1,0 +1,62 @@
+{
+  "fund_code": "011261",
+  "fund_name": "金鹰新能源混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 82.86,
+  "parsed_weight": 42.19,
+  "missing_weight": 40.67,
+  "positions": [
+    {
+      "stock_code": "300750",
+      "stock_name": "宁德时代",
+      "weight": 9.07
+    },
+    {
+      "stock_code": "002028",
+      "stock_name": "思源电气",
+      "weight": 7.21
+    },
+    {
+      "stock_code": "605117",
+      "stock_name": "德业股份",
+      "weight": 4.16
+    },
+    {
+      "stock_code": "300274",
+      "stock_name": "阳光电源",
+      "weight": 3.76
+    },
+    {
+      "stock_code": "600487",
+      "stock_name": "亨通光电",
+      "weight": 3.01
+    },
+    {
+      "stock_code": "002837",
+      "stock_name": "英维克",
+      "weight": 3.0
+    },
+    {
+      "stock_code": "603799",
+      "stock_name": "华友钴业",
+      "weight": 3.0
+    },
+    {
+      "stock_code": "605376",
+      "stock_name": "博迁新材",
+      "weight": 3.0
+    },
+    {
+      "stock_code": "603606",
+      "stock_name": "东方电缆",
+      "weight": 3.0
+    },
+    {
+      "stock_code": "600522",
+      "stock_name": "中天科技",
+      "weight": 2.98
+    }
+  ],
+  "fetched_at": "2026-05-07 23:14:42",
+  "data_source": "eastmoney"
+}

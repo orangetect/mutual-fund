@@ -1,0 +1,62 @@
+{
+  "fund_code": "022243",
+  "fund_name": "中邮军民融合灵活配置混合C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 93.16,
+  "parsed_weight": 26.17,
+  "missing_weight": 66.99,
+  "positions": [
+    {
+      "stock_code": "600893",
+      "stock_name": "航发动力",
+      "weight": 5.16
+    },
+    {
+      "stock_code": "300900",
+      "stock_name": "广联航空",
+      "weight": 2.76
+    },
+    {
+      "stock_code": "301005",
+      "stock_name": "超捷股份",
+      "weight": 2.37
+    },
+    {
+      "stock_code": "000065",
+      "stock_name": "北方国际",
+      "weight": 2.34
+    },
+    {
+      "stock_code": "688081",
+      "stock_name": "兴图新科",
+      "weight": 2.34
+    },
+    {
+      "stock_code": "688270",
+      "stock_name": "ST臻镭",
+      "weight": 2.32
+    },
+    {
+      "stock_code": "600184",
+      "stock_name": "光电股份",
+      "weight": 2.3
+    },
+    {
+      "stock_code": "301571",
+      "stock_name": "国科天成",
+      "weight": 2.26
+    },
+    {
+      "stock_code": "300775",
+      "stock_name": "三角防务",
+      "weight": 2.2
+    },
+    {
+      "stock_code": "600316",
+      "stock_name": "洪都航空",
+      "weight": 2.12
+    }
+  ],
+  "fetched_at": "2026-05-14 14:05:03",
+  "data_source": "eastmoney"
+}

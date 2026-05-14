@@ -1,0 +1,62 @@
+{
+  "fund_code": "025647",
+  "fund_name": "平安高端装备混合发起式C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 90.2,
+  "parsed_weight": 51.29,
+  "missing_weight": 38.91,
+  "positions": [
+    {
+      "stock_code": "600879",
+      "stock_name": "航天电子",
+      "weight": 8.61
+    },
+    {
+      "stock_code": "002149",
+      "stock_name": "西部材料",
+      "weight": 6.49
+    },
+    {
+      "stock_code": "688387",
+      "stock_name": "信科移动",
+      "weight": 5.48
+    },
+    {
+      "stock_code": "600118",
+      "stock_name": "中国卫星",
+      "weight": 5.16
+    },
+    {
+      "stock_code": "688270",
+      "stock_name": "臻镭科技",
+      "weight": 4.53
+    },
+    {
+      "stock_code": "001400",
+      "stock_name": "江顺科技",
+      "weight": 4.51
+    },
+    {
+      "stock_code": "688378",
+      "stock_name": "奥来德",
+      "weight": 4.36
+    },
+    {
+      "stock_code": "688385",
+      "stock_name": "复旦微电",
+      "weight": 4.15
+    },
+    {
+      "stock_code": "688818",
+      "stock_name": "电科蓝天",
+      "weight": 4.09
+    },
+    {
+      "stock_code": "300751",
+      "stock_name": "迈为股份",
+      "weight": 3.91
+    }
+  ],
+  "fetched_at": "2026-05-07 23:13:42",
+  "data_source": "eastmoney"
+}

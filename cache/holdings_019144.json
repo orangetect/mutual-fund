@@ -1,0 +1,62 @@
+{
+  "fund_code": "019144",
+  "fund_name": "东财景气驱动混合发起式C",
+  "holdings_asof_date": "2026-03-31",
+  "stock_total_weight": 94.0,
+  "parsed_weight": 84.93,
+  "missing_weight": 9.07,
+  "positions": [
+    {
+      "stock_code": "002149",
+      "stock_name": "西部材料",
+      "weight": 10.64
+    },
+    {
+      "stock_code": "601698",
+      "stock_name": "中国卫通",
+      "weight": 9.5
+    },
+    {
+      "stock_code": "600118",
+      "stock_name": "中国卫星",
+      "weight": 9.47
+    },
+    {
+      "stock_code": "688387",
+      "stock_name": "信科移动",
+      "weight": 9.47
+    },
+    {
+      "stock_code": "301005",
+      "stock_name": "超捷股份",
+      "weight": 9.36
+    },
+    {
+      "stock_code": "688523",
+      "stock_name": "航天环宇",
+      "weight": 8.46
+    },
+    {
+      "stock_code": "688270",
+      "stock_name": "ST臻镭",
+      "weight": 8.21
+    },
+    {
+      "stock_code": "600879",
+      "stock_name": "航天电子",
+      "weight": 7.03
+    },
+    {
+      "stock_code": "300762",
+      "stock_name": "上海瀚讯",
+      "weight": 6.55
+    },
+    {
+      "stock_code": "688568",
+      "stock_name": "中科星图",
+      "weight": 6.24
+    }
+  ],
+  "fetched_at": "2026-05-07 23:13:40",
+  "data_source": "eastmoney"
+}
